@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İnteraktif Periyodik Tablo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1><a href="index.html">⚗️ İnteraktif Periyodik Tablo</a></h1></header>
+<main>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Ara: ad, sembol veya atom numarası" size="30">
+    <select id="st"><option value="">Tüm haller</option><option>Katı</option><option>Sıvı</option><option>Gaz</option><option>Bilinmiyor</option></select>
+    <button id="reset">Temizle</button>
+    <a href="qr.html" class="noprint" style="align-self:center;color:inherit">QR kodlar</a>
+  </div>
+  <div class="chips" id="chips"></div>
+  <div class="wrap"><div id="pt"></div></div>
+  <p id="count" style="text-align:center;color:var(--mut)"></p>
+</main>
+<script src="common.js"></script>
+<script>
+const pt = document.getElementById("pt"), q = document.getElementById("q"), st = document.getElementById("st");
+let cat = "";
+const cells = EL.map(e => {
+  const a = document.createElement("a");
+  a.className = "el"; a.href = "element.html?e=" + e.id;
+  a.style.background = CATS[e.cat][1];
+  a.style.gridRow = e.pos[0]; a.style.gridColumn = e.pos[1];
+  a.title = e.name;
+  a.innerHTML = `<small>${e.z}</small><b>${e.sym}</b><span>${e.name}</span>`;
+  pt.appendChild(a); return a;
+});
+[["6", "57–71", 3, "lantanit"], ["7", "89–103", 3, "aktinit"]].forEach(([r, t, c, k]) => {
+  const d = document.createElement("div"); d.className = "ph"; d.textContent = t;
+  d.style.gridRow = r; d.style.gridColumn = c; d.style.background = CATS[k][1]; pt.appendChild(d);
+});
+const chips = document.getElementById("chips");
+Object.entries(CATS).forEach(([k, [n, c]]) => {
+  const s = document.createElement("span"); s.className = "chip"; s.style.background = c; s.textContent = n;
+  s.onclick = () => { cat = cat === k ? "" : k; chips.querySelectorAll(".chip").forEach(x => x.classList.remove("on")); if (cat) s.classList.add("on"); apply(); };
+  chips.appendChild(s);
+});
+const norm = s => s.toLocaleLowerCase("tr").replace(/ı/g, "i").normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+function apply() {
+  const t = norm(q.value.trim()); let n = 0;
+  EL.forEach((e, i) => {
+    const ok = (!t || norm(e.name).includes(t) || e.id === t || String(e.z) === t) && (!cat || e.cat === cat) && (!st.value || e.state === st.value);
+    cells[i].classList.toggle("dim", !ok); if (ok) n++;
+  });
+  document.getElementById("count").textContent = n + " element gösteriliyor";
+}
+q.oninput = st.onchange = apply;
+q.onkeydown = ev => { if (ev.key === "Enter") { const m = cells.filter(c => !c.classList.contains("dim")); if (m.length === 1) location = m[0].href; } };
+document.getElementById("reset").onclick = () => { q.value = ""; st.value = ""; cat = ""; chips.querySelectorAll(".chip").forEach(x => x.classList.remove("on")); apply(); };
+apply();
+</script>
+</body>
+</html>

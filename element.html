@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Element</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1><a href="index.html">⚗️ İnteraktif Periyodik Tablo</a></h1></header>
+<main id="m"></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="common.js"></script>
+<script>
+const e = byId(new URLSearchParams(location.search).get("e"));
+const m = document.getElementById("m");
+if (!e) {
+  m.innerHTML = '<div class="card">Element bulunamadı. <a href="index.html">Tabloya dön</a></div>';
+} else {
+  document.title = e.name + " (" + e.sym + ")";
+  const d = DETAILS[e.id] || {};
+  const p = EL[e.z - 2], n = EL[e.z];
+  const neutron = Math.round(e.mass) - e.z;
+  m.innerHTML = `
+  <div class="card hero">
+    <div class="big" style="background:${CATS[e.cat][1]}"><small>${e.z}</small><b>${e.sym}</b><span style="text-align:center">${e.name}</span></div>
+    <div><h2 style="margin:0">${e.name}</h2><p style="margin:4px 0;color:var(--mut)">${CATS[e.cat][0]}</p></div>
+  </div>
+  <div class="card"><h3>Açıklama</h3><p>${d.aciklama || autoText(e)}</p>${d.kullanim ? `<p><b>Kullanım alanları:</b> ${d.kullanim}</p>` : ""}</div>
+  <div class="card"><h3>Özellikler</h3><div class="grid2">
+    <div><small>Atom numarası</small>${e.z}</div>
+    <div><small>Atom kütlesi</small>${e.mass} u</div>
+    <div><small>Proton / Elektron</small>${e.z}</div>
+    <div><small>Nötron (yaklaşık)</small>${neutron}</div>
+    <div><small>Periyot</small>${e.period}</div>
+    <div><small>Grup</small>${e.group || "f-bloğu"}</div>
+    <div><small>Sınıf</small>${CATS[e.cat][0]}</div>
+    <div><small>Oda koşullarında hali</small>${e.state}</div>
+  </div></div>
+  <div class="card" id="audioCard"><h3>🔊 Sesli anlatım</h3><audio controls preload="none" src="audio/${e.id}.mp3"></audio><p id="noaudio" style="display:none;color:var(--mut)">Bu element için seslendirme henüz eklenmedi.</p></div>
+  <div class="card" id="photoCard"><h3>Fotoğraflar</h3><div class="photos" id="photos"></div><p id="nophoto" style="display:none;color:var(--mut)">Fotoğraf henüz eklenmedi.</p></div>
+  <div class="card"><h3>QR kod</h3><div id="qr"></div><p><button id="dl">PNG indir</button></p></div>
+  <div class="card nav">
+    ${p ? `<a href="element.html?e=${p.id}">← ${p.name}</a>` : "<span></span>"}
+    <a href="index.html">Tablo</a>
+    ${n ? `<a href="element.html?e=${n.id}">${n.name} →</a>` : "<span></span>"}
+  </div>`;
+  // Ses yoksa mesaj göster
+  const au = m.querySelector("audio");
+  au.addEventListener("error", () => { au.style.display = "none"; document.getElementById("noaudio").style.display = "block"; });
+  // Fotoğraflar: img/fe-1.jpg, fe-2.jpg, fe-3.jpg (jpg veya webp)
+  let ok = 0, done = 0;
+  const box = document.getElementById("photos");
+  [1, 2, 3].forEach(i => {
+    const im = new Image(); im.alt = e.name + " " + i;
+    let tryWebp = false;
+    im.onload = () => { ok++; box.appendChild(im); fin(); };
+    im.onerror = () => { if (!tryWebp) { tryWebp = true; im.src = `img/${e.id}-${i}.webp`; } else fin(); };
+    im.src = `img/${e.id}-${i}.jpg`;
+  });
+  function fin() { if (++done === 3 && !ok) document.getElementById("nophoto").style.display = "block"; }
+  // QR kod: bu sayfanın adresini kodlar
+  const url = location.origin + location.pathname + "?e=" + e.id;
+  new QRCode(document.getElementById("qr"), { text: url, width: 200, height: 200, correctLevel: QRCode.CorrectLevel.M });
+  document.getElementById("dl").onclick = () => {
+    const c = document.querySelector("#qr canvas"), a = document.createElement("a");
+    a.href = c.toDataURL("image/png"); a.download = "qr-" + e.id + ".png"; a.click();
+  };
+}
+</script>
+</body>
+</html>

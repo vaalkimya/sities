@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tüm QR Kodlar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1><a href="index.html">⚗️ QR Kodlar</a></h1></header>
+<main>
+  <div class="tools">
+    <button onclick="print()">🖨️ Yazdır</button>
+    <span style="align-self:center;color:var(--mut)" id="base"></span>
+  </div>
+  <div class="qrs" id="qrs"></div>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="common.js"></script>
+<script>
+// Adres bu sayfanın bulunduğu yerden otomatik alınır (özel alan adına geçince de doğru çalışır)
+const BASE = new URL("element.html", location.href).href;
+document.getElementById("base").textContent = "Kodlanan adres: " + BASE + "?e=...";
+const box = document.getElementById("qrs");
+EL.forEach(e => {
+  const c = document.createElement("div"); c.className = "qrc";
+  c.innerHTML = `<div class="q"></div><b>${e.z} · ${e.sym}</b><br><small>${e.name}</small><br><button class="noprint">PNG indir</button>`;
+  box.appendChild(c);
+  new QRCode(c.querySelector(".q"), { text: BASE + "?e=" + e.id, width: 140, height: 140, correctLevel: QRCode.CorrectLevel.M });
+  c.querySelector("button").onclick = () => {
+    const a = document.createElement("a");
+    a.href = c.querySelector("canvas").toDataURL("image/png"); a.download = "qr-" + e.id + ".png"; a.click();
+  };
+});
+</script>
+</body>
+</html>
