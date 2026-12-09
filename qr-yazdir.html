@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Kodlarını Yazdır — Periyodik Tablo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#17212b;background:#f3f5f8;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:18px 16px 40px}
+h1{margin:0 0 4px;font-size:26px}
+.sub{margin:0 0 16px;color:#5b6876}
+.panel{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(20,30,40,.12);padding:16px;margin-bottom:16px}
+label{display:block;font-weight:600;font-size:14px;margin-bottom:4px}
+input[type=text]{width:100%;padding:10px 12px;border:1.5px solid #c8d1da;border-radius:10px;font-size:15px}
+input[type=text]:focus,select:focus{outline:none;border-color:#0f766e;box-shadow:0 0 0 3px rgba(15,118,110,.18)}
+select{padding:9px 10px;border:1.5px solid #c8d1da;border-radius:10px;font-size:15px;background:#fff}
+.opts{display:flex;flex-wrap:wrap;gap:16px 22px;margin-top:14px;align-items:flex-end}
+.opts>div{min-width:150px}
+.btn{padding:10px 16px;border:1.5px solid #c8d1da;border-radius:10px;background:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.btn.primary{background:#0f766e;border-color:#0f766e;color:#fff}
+.btn:disabled{opacity:.6;cursor:wait}
+.warn{margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#fff7e0;border:1px solid #f0d27a;font-size:14px}
+.ex{margin:10px 0 0;font-size:13.5px;color:#5b6876;word-break:break-all}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(calc(var(--sz,3cm) + 14px),max-content));gap:10px;justify-content:start}
+.card{break-inside:avoid;page-break-inside:avoid;border:1px solid #cfd6dd;border-radius:6px;padding:6px;background:#fff;text-align:center;width:calc(var(--sz,3cm) + 14px)}
+.card svg{display:block;width:var(--sz,3cm);height:var(--sz,3cm);margin:0 auto}
+.card .lb{margin-top:3px;font-size:11px;font-weight:700;line-height:1.2;white-space:nowrap;overflow:hidden}
+.card .lb span{font-weight:400;color:#555}
+.nolabel .lb{display:none}
+a{color:#0b5a54}
+@media print{
+  body{background:#fff}
+  .noprint{display:none!important}
+  .wrap{padding:0;max-width:none}
+  .grid{gap:6px}
+  .card{border:1px dashed #999}
+  @page{margin:10mm}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="noprint">
+    <h1>QR Kodlarını Yazdır</h1>
+    <p class="sub">118 elementin QR kodu burada hazırlanır. Yazdırıp kesebilir ya da PNG dosyaları olarak indirebilirsin. <a href="index.html">← Siteye dön</a></p>
+
+    <div class="panel">
+      <label for="base">Sitenin yayınlandığı adres</label>
+      <input type="text" id="base" autocomplete="off" spellcheck="false">
+      <p class="ex" id="ex"></p>
+      <div class="warn" id="warn" hidden></div>
+
+      <div class="opts">
+        <div><label for="size">QR boyutu: <span id="sizeV">3</span> cm</label><input type="range" id="size" min="2" max="6" step="0.5" value="3"></div>
+        <div><label for="ecc">Hata düzeltme</label>
+          <select id="ecc"><option value="M" selected>Orta (M) — önerilen</option><option value="Q">Yüksek (Q) — zarar görmeye daha dayanıklı</option><option value="L">Düşük (L) — daha sade desen</option></select></div>
+        <div><label for="lbl">Etiket</label>
+          <select id="lbl"><option value="1" selected>No + sembol + ad</option><option value="2">Sadece sembol</option><option value="0">Etiket yok</option></select></div>
+        <div><button class="btn primary" id="print" type="button">Yazdır / PDF kaydet</button></div>
+        <div><button class="btn" id="zip" type="button">Hepsini PNG olarak indir (.zip)</button></div>
+      </div>
+      <p class="ex" id="zipStatus"></p>
+    </div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+</div>
+
+<script src="data.js"></script>
+<script src="qr.js"></script>
+<script>
+(function(){
+'use strict';
+function $(id){return document.getElementById(id)}
+var baseInput = $('base'), grid = $('grid');
+
+function cleanBase(v){
+  v = (v||'').trim().split('#')[0];
+  if(!v) return '';
+  if(!/^[a-z][a-z0-9+.-]*:/i.test(v)) v = 'https://'+v;
+  if(!/\/$/.test(v) && !/\.html?$/i.test(v) && v.indexOf('?')<0) v += '/';
+  return v;
+}
+function guessBase(){
+  var u = location.href.split('#')[0].split('?')[0];
+  return u.replace(/[^\/]*$/,'');           // bu sayfanın klasörü
+}
+function urlFor(z){ return cleanBase(baseInput.value)+'#'+z; }
+
+var DEFAULT_BASE = 'https://vaalkimya.github.io/sities/';
+(function(){
+  var g = guessBase();
+  baseInput.value = (/^file:/i.test(g) || /^https?:\/\/(localhost|127\.|192\.168\.|10\.)/i.test(g)) ? DEFAULT_BASE : g;
+})();
+
+function updateWarn(){
+  var b = cleanBase(baseInput.value), w = $('warn');
+  $('ex').textContent = b ? 'Örnek: Demir (26) için QR şu adrese gider → '+b+'#26' : '';
+  var bad = /^file:/i.test(b) || /^https?:\/\/(localhost|127\.|192\.168\.|10\.)/i.test(b);
+  w.hidden = !bad;
+  if(bad) w.textContent = 'Dikkat: Bu adres sadece bu bilgisayarda çalışır. Siteyi internette yayınladıktan sonra, yayındaki adresten bu sayfayı aç (ya da yukarıdaki kutuya yayın adresini yaz). Telefon bu adrese ulaşamaz.';
+}
+
+function build(){
+  var ecc = $('ecc').value, mode = $('lbl').value;
+  grid.className = 'grid' + (mode==='0' ? ' nolabel' : '');
+  grid.style.setProperty('--sz', $('size').value+'cm');
+  $('sizeV').textContent = $('size').value.replace('.',',');
+  grid.innerHTML = '';
+  ELEMENTS.forEach(function(e){
+    var q = QR.encode(urlFor(e.z), ecc);
+    var c = document.createElement('div'); c.className='card';
+    var label = mode==='2' ? e.s : e.z+' · '+e.s+' <span>'+e.ad+'</span>';
+    c.innerHTML = QR.toSvg(q,2) + '<div class="lb">'+label+'</div>';
+    grid.appendChild(c);
+  });
+}
+function refresh(){ updateWarn(); try{ build(); }catch(err){ $('warn').hidden=false; $('warn').textContent='QR üretilemedi: '+err.message+' (adres çok uzun olabilir)'; } }
+
+baseInput.addEventListener('input', refresh);
+['size','ecc','lbl'].forEach(function(id){ $(id).addEventListener('input', refresh); });
+$('print').addEventListener('click', function(){ window.print(); });
+
+/* ---- basit ZIP yazıcı (sıkıştırmasız) ---- */
+var CRC = (function(){ var t=new Uint32Array(256); for(var n=0;n<256;n++){ var c=n; for(var k=0;k<8;k++) c = c&1 ? 0xEDB88320^(c>>>1) : c>>>1; t[n]=c>>>0; } return t; })();
+function crc32(buf){ var c=0xFFFFFFFF; for(var i=0;i<buf.length;i++) c = CRC[(c^buf[i])&0xFF]^(c>>>8); return (c^0xFFFFFFFF)>>>0; }
+function u16(v){ return [v&255,(v>>>8)&255]; }
+function u32(v){ return [v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255]; }
+function makeZip(files){
+  var parts=[], central=[], offset=0, enc=new TextEncoder();
+  var d=new Date(), time=(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1), date=((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate();
+  files.forEach(function(f){
+    var name=enc.encode(f.name), crc=crc32(f.data), size=f.data.length;
+    var lh = new Uint8Array([].concat([0x50,0x4B,3,4],u16(20),u16(0x0800),u16(0),u16(time),u16(date),u32(crc),u32(size),u32(size),u16(name.length),u16(0)));
+    parts.push(lh,name,f.data);
+    central.push({name:name,crc:crc,size:size,off:offset});
+    offset += lh.length+name.length+size;
+  });
+  var cdStart=offset, cdSize=0;
+  central.forEach(function(c){
+    var h = new Uint8Array([].concat([0x50,0x4B,1,2],u16(20),u16(20),u16(0x0800),u16(0),u16(time),u16(date),u32(c.crc),u32(c.size),u32(c.size),u16(c.name.length),u16(0),u16(0),u16(0),u16(0),u32(0),u32(c.off)));
+    parts.push(h,c.name); cdSize += h.length+c.name.length;
+  });
+  parts.push(new Uint8Array([].concat([0x50,0x4B,5,6],u16(0),u16(0),u16(files.length),u16(files.length),u32(cdSize),u32(cdStart),u16(0))));
+  return new Blob(parts,{type:'application/zip'});
+}
+function canvasPng(canvas){
+  return new Promise(function(res){ canvas.toBlob(function(b){ b.arrayBuffer().then(function(ab){ res(new Uint8Array(ab)); }); },'image/png'); });
+}
+function pad3(n){ return ('00'+n).slice(-3); }
+
+$('zip').addEventListener('click', function(){
+  var btn=this, st=$('zipStatus'), ecc=$('ecc').value, files=[], i=0;
+  btn.disabled=true;
+  function step(){
+    if(i>=ELEMENTS.length){
+      var blob = makeZip(files), a=document.createElement('a');
+      a.href=URL.createObjectURL(blob); a.download='periyodik-tablo-qr-kodlari.zip';
+      document.body.appendChild(a); a.click(); a.remove();
+      st.textContent='Hazır: 118 QR kodu indirildi.'; btn.disabled=false; return;
+    }
+    var e=ELEMENTS[i++]; st.textContent='Hazırlanıyor… '+i+' / 118';
+    var c=document.createElement('canvas'); QR.toCanvas(c, QR.encode(urlFor(e.z),ecc), 1000, 4);
+    canvasPng(c).then(function(data){ files.push({name:'QR-'+pad3(e.z)+'-'+e.s+'.png', data:data}); setTimeout(step,0); });
+  }
+  step();
+});
+
+refresh();
+})();
+</script>
+</body>
+</html>

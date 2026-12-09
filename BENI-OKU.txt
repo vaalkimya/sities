@@ -1,0 +1,61 @@
+PERİYODİK TABLO SİTESİ — KURULUM REHBERİ
+=========================================
+
+Bu klasör hazır bir web sitesidir. Programlama bilmen gerekmez.
+
+KLASÖRDEKİ DOSYALAR
+  index.html       Ana sayfa (periyodik tablo + element sayfaları)
+  qr-yazdir.html   118 QR kodunu hazırlar, yazdırır, PNG olarak indirir
+  data.js          118 elementin bilgileri (Not Defteri ile açıp düzeltebilirsin)
+  config.js        Okul / ekip / öğretmen adı (BURAYI DOLDUR)
+  credits.js       Fotoğraf kaynakları (isteğe bağlı)
+  qr.js            QR kod üretici (dokunma)
+  images/          Fotoğraflar  ->  1.jpg ... 118.jpg
+  audio/           Ses dosyaları -> 1.mp3 ... 118.mp3
+
+ADIM 1 — Önce bilgisayarında dene
+  index.html dosyasına çift tıkla. Tarayıcıda açılır. (QR kodları bu aşamada
+  doğru çalışmaz, o yüzden QR'ı en sona bırak.)
+
+ADIM 2 — config.js dosyasını doldur
+  Not Defteri ile aç, okul adını ve ekibinizin isimlerini tırnakların içine yaz.
+
+ADIM 3 — Fotoğrafları ve sesleri ekle
+  images ve audio klasörlerindeki README.txt dosyalarını oku. Dosya adları
+  atom numarası olacak (26.jpg, 26.mp3). Hepsi bitmeden de yayınlayabilirsin;
+  eksik olanlarda "henüz eklenmedi" yazar. Sonradan ekleyebilirsin.
+
+ADIM 4 — Ücretsiz yayınla (GitHub Pages)
+  1) github.com'da ücretsiz hesap aç. Kullanıcı adını dikkatli seç; adresin
+     içinde görünecek.
+  2) Sağ üstte "+" > "New repository". Adı: periyodik-tablo
+     "Public" seçili olsun > "Create repository".
+  3) "uploading an existing file" bağlantısına tıkla.
+  4) Bu klasörün İÇİNDEKİ her şeyi (index.html, data.js, images, audio ...)
+     pencereye sürükle. Tek seferde en fazla 100 dosya yüklenir; fotoğraf ve
+     sesleri 2-3 seferde yükle. Her seferde en alttaki "Commit changes" düğmesine bas.
+  5) "Settings" > "Pages" > Source: "Deploy from a branch" >
+     Branch: main, klasör: / (root) > "Save".
+  6) 1-2 dakika sonra sayfanın üstünde adresin görünür:
+        https://KULLANICIADIN.github.io/periyodik-tablo/
+     Telefonundan aç, çalıştığını gör.
+
+ADIM 5 — QR kodları
+  Yayın adresinde  .../periyodik-tablo/qr-yazdir.html  sayfasını aç.
+  Adres kutusu otomatik doğru gelir. Yazdır'a bas ya da "Hepsini PNG olarak
+  indir" ile 118 PNG al. Yazdırmadan önce 2-3 tanesini telefonla okut.
+
+ÇOK ÖNEMLİ
+  * QR kodlarını bastıktan sonra sitenin adresini (kullanıcı adı veya
+    repository adı) DEĞİŞTİRME. Değişirse basılmış kodlar çalışmaz.
+  * Dosya adlarında büyük/küçük harf önemlidir: 26.jpg doğru, 26.JPG yanlış.
+  * Yeni fotoğraf/ses eklemek için GitHub'da repository'ye girip
+    "Add file" > "Upload files" demen yeterli. QR'lar aynı kalır.
+  * Elementlerin bilgilerini yayınlamadan önce ders kitabınızla / öğretmeninizle
+    karşılaştır. Erime-kaynama noktaları yuvarlatılmış değerlerdir; son
+    elementlerin (104-118) özellikleri deneysel olarak tam bilinmez.
+
+ALTERNATİF (daha kolay ama her biri kayıt ister)
+  * Cloudflare Pages: "Direct Upload" ile klasörü sürükle-bırak, adres:
+    proje-adi.pages.dev
+  * Netlify Drop: app.netlify.com/drop, adres: proje-adi.netlify.app
