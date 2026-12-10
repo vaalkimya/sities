@@ -101,9 +101,21 @@ main{max-width:1280px;margin:0 auto;padding:14px 16px 40px}
 .tile .nm{position:absolute;left:0;right:0;bottom:12%;text-align:center;font-size:9cqw;font-weight:700}
 .tile .ms{position:absolute;left:0;right:0;bottom:4%;text-align:center;font-size:6.5cqw;opacity:.75}
 .photo{margin:0;position:relative;background:#e9edf1}
-.photo img{display:block;width:100%;height:auto;max-height:420px;object-fit:cover}
 .photo .none{aspect-ratio:4/3;display:grid;place-items:center;text-align:center;padding:16px;color:var(--muted);font-size:14px;background:repeating-linear-gradient(45deg,#eef1f4,#eef1f4 12px,#e6eaee 12px,#e6eaee 24px)}
-.photo figcaption{padding:7px 12px;font-size:12px;color:var(--muted);background:#fff}
+.gal{position:relative}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:center;aspect-ratio:4/3;background:#e9edf1}
+.slide img{display:block;width:100%;height:100%;object-fit:cover}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border-radius:50%;border:0;background:rgba(255,255,255,.9);box-shadow:0 1px 6px rgba(0,0,0,.3);font-size:22px;line-height:1;display:grid;place-items:center}
+.gnav.prev{left:8px}.gnav.next{right:8px}
+.gnav[disabled]{opacity:.35;cursor:default}
+.badge-n{position:absolute;right:8px;top:8px;padding:2px 9px;border-radius:999px;background:rgba(23,33,43,.72);color:#fff;font-size:12px;font-weight:700}
+.thumbs{display:flex;gap:8px;padding:8px 10px;background:#fff;overflow-x:auto}
+.th{flex:0 0 auto;width:64px;height:48px;padding:0;border:2px solid transparent;border-radius:8px;overflow:hidden;opacity:.6;background:#e9edf1}
+.th img{display:block;width:100%;height:100%;object-fit:cover}
+.th[aria-current="true"]{border-color:var(--dk);opacity:1}
+.photo figcaption{padding:2px 12px 8px;font-size:12px;color:var(--muted);background:#fff;min-height:24px}
 .audio{padding:14px}
 .audio h3{margin:0 0 8px;font-size:15px;display:flex;align-items:center;gap:8px}
 .audio audio{width:100%}
@@ -405,7 +417,7 @@ function showDetail(e){
      '<div>'+
        '<div class="panel">'+
          '<div class="tile"><span class="n">'+e.z+'</span><span class="sy">'+e.s+'</span><span class="nm">'+esc(e.ad)+'</span><span class="ms">'+fmtMass(e)+'</span></div>'+
-         '<figure class="photo" id="photoBox"><div class="none">Fotoğraf yükleniyor…</div></figure>'+
+         '<figure class="photo" id="photoBox"><div class="none">Fotoğraflar yükleniyor…</div></figure>'+
          '<div class="audio" id="audioBox"></div>'+
        '</div>'+
      '</div>'+
@@ -454,24 +466,75 @@ function showDetail(e){
     else { var t=document.createElement('textarea'); t.value=url; document.body.appendChild(t); t.select(); try{document.execCommand('copy'); done();}catch(x){} t.remove(); }
   };
 
-  /* fotoğraf: images/<no>.jpg|jpeg|png|webp */
-  var box = $('photoBox'), img = new Image(), i=0;
-  img.alt = e.ad+' elementinin fotoğrafı';
-  function nextImg(){
-    if(my!==token) return;
-    if(i>=IMG_EXT.length){
+  /* fotoğraflar: images/<no>.jpg, <no>-2.jpg, <no>-3.jpg (jpg|jpeg|png|webp) */
+  var box = $('photoBox');
+  function probe(base, cb){
+    var im = new Image(), i = 0;
+    im.alt = e.ad+' fotoğrafı';
+    function nxt(){ if(i>=IMG_EXT.length){ cb(null); return; } im.src = 'images/'+base+'.'+IMG_EXT[i++]; }
+    im.onload = function(){ cb(im); };
+    im.onerror = nxt;
+    nxt();
+  }
+  var found = [null,null,null], pending = 3;
+  [e.z, e.z+'-2', e.z+'-3'].forEach(function(base, idx){
+    probe(base, function(im){
+      found[idx] = im ? {img:im, key:base} : null;
+      if(--pending===0 && my===token) buildGallery(found.filter(Boolean));
+    });
+  });
+  function credit(key){
+    if(typeof CREDITS==='undefined') return '';
+    return CREDITS[key] || (String(key)===String(e.z) ? '' : '');
+  }
+  function buildGallery(list){
+    if(!list.length){
       box.innerHTML = '<div class="none">'+esc(e.ad)+' için fotoğraf henüz eklenmedi.<br>(images/'+e.z+'.jpg dosyasını ekle)</div>';
       return;
     }
-    img.src = 'images/'+e.z+'.'+IMG_EXT[i++];
+    box.innerHTML = '<div class="gal"><div class="track" tabindex="0" aria-label="Fotoğraflar, yana kaydır"></div></div><div class="thumbs" hidden></div><figcaption></figcaption>';
+    var track = box.querySelector('.track'), gal = box.querySelector('.gal'), thumbs = box.querySelector('.thumbs'), cap = box.querySelector('figcaption');
+    var slides = [], ths = [], cur = 0;
+    list.forEach(function(f, i){
+      var sl = document.createElement('div'); sl.className='slide'; sl.appendChild(f.img); track.appendChild(sl); slides.push(sl);
+      if(list.length>1){
+        var t = document.createElement('button'); t.type='button'; t.className='th'; t.setAttribute('aria-label',(i+1)+'. fotoğraf');
+        var ti = new Image(); ti.src = f.img.src; ti.alt=''; t.appendChild(ti);
+        t.addEventListener('click', function(){ go(i); });
+        thumbs.appendChild(t); ths.push(t);
+      }
+    });
+    function show(i){
+      cur = i;
+      ths.forEach(function(t,k){ t.setAttribute('aria-current', String(k===i)); });
+      cap.textContent = credit(list[i].key);
+      if(prev){ prev.disabled = i===0; next.disabled = i===list.length-1; cnt.textContent=(i+1)+' / '+list.length; }
+      if(ths[i] && ths[i].scrollIntoView) { var tr = thumbs; var l = ths[i].offsetLeft - tr.clientWidth/2 + ths[i].clientWidth/2; tr.scrollTo({left:l,behavior:'smooth'}); }
+    }
+    function go(i){ track.scrollTo({left: i*track.clientWidth, behavior:'smooth'}); show(i); }
+    var prev=null, next=null, cnt=null;
+    if(list.length>1){
+      thumbs.hidden = false;
+      prev = document.createElement('button'); prev.type='button'; prev.className='gnav prev'; prev.setAttribute('aria-label','Önceki fotoğraf'); prev.textContent='‹';
+      next = document.createElement('button'); next.type='button'; next.className='gnav next'; next.setAttribute('aria-label','Sonraki fotoğraf'); next.textContent='›';
+      cnt = document.createElement('span'); cnt.className='badge-n';
+      prev.onclick = function(){ if(cur>0) go(cur-1); }; next.onclick = function(){ if(cur<list.length-1) go(cur+1); };
+      gal.appendChild(prev); gal.appendChild(next); gal.appendChild(cnt);
+      var raf = 0;
+      track.addEventListener('scroll', function(){
+        cancelAnimationFrame(raf);
+        raf = requestAnimationFrame(function(){
+          var i = Math.round(track.scrollLeft / track.clientWidth);
+          if(i!==cur && i>=0 && i<list.length) show(i);
+        });
+      }, {passive:true});
+      track.addEventListener('keydown', function(ev){
+        if(ev.key==='ArrowRight' && cur<list.length-1){ ev.preventDefault(); ev.stopPropagation(); go(cur+1); }
+        if(ev.key==='ArrowLeft' && cur>0){ ev.preventDefault(); ev.stopPropagation(); go(cur-1); }
+      });
+    }
+    show(0);
   }
-  img.onload = function(){
-    if(my!==token) return;
-    box.innerHTML=''; box.appendChild(img);
-    if(cr){ var fc=document.createElement('figcaption'); fc.textContent=cr; box.appendChild(fc); }
-  };
-  img.onerror = nextImg;
-  nextImg();
 
   /* ses: audio/<no>.mp3|m4a|ogg|wav */
   var ab = $('audioBox');
@@ -523,7 +586,7 @@ function route(){
 }
 window.addEventListener('hashchange', route);
 document.addEventListener('keydown', function(ev){
-  if(ev.target && /INPUT|SELECT|TEXTAREA/.test(ev.target.tagName)) return;
+  if(ev.target && (/INPUT|SELECT|TEXTAREA/.test(ev.target.tagName) || (ev.target.classList && ev.target.classList.contains('track')))) return;
   var e = parseHash(); if(!e) return;
   if(ev.key==='Escape') location.hash='';
   else if(ev.key==='ArrowLeft' && BY[e.z-1]) location.hash='#'+(e.z-1);

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fotoğraf Bulucu — Periyodik Tablo</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#17212b;background:#f3f5f8;line-height:1.5}
+.wrap{max-width:1100px;margin:0 auto;padding:18px 16px 60px}
+h1{margin:0 0 4px;font-size:26px}
+.sub{margin:0 0 14px;color:#5b6876}
+.panel{background:#fff;border-radius:14px;box-shadow:0 1px 3px rgba(20,30,40,.12);padding:16px;margin-bottom:14px}
+.btn{padding:10px 16px;border:1.5px solid #c8d1da;border-radius:10px;background:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.btn.primary{background:#0f766e;border-color:#0f766e;color:#fff}
+.btn:disabled{opacity:.55;cursor:wait}
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+progress{width:240px;height:14px}
+.note{font-size:13.5px;color:#5b6876;margin:8px 0 0}
+.bar-sticky{position:sticky;top:0;z-index:5;background:rgba(243,245,248,.96);padding:8px 0}
+.item{display:grid;grid-template-columns:150px 1fr;gap:12px;background:#fff;border-radius:12px;padding:10px 12px;margin-bottom:8px;box-shadow:0 1px 2px rgba(20,30,40,.1)}
+.item h3{margin:0;font-size:16px}
+.item h3 span{display:inline-block;min-width:34px;margin-right:6px;padding:1px 6px;border-radius:6px;background:#e7f3f1;color:#0b5a54;font-size:13px}
+.item small{color:#5b6876;display:block}
+.cands{display:flex;gap:8px;flex-wrap:wrap}
+.cand{width:124px;border:2px solid #dde3e9;border-radius:10px;overflow:hidden;background:#fafbfc;cursor:pointer;padding:0;text-align:left}
+.cand[aria-pressed="true"]{border-color:#0f766e;box-shadow:0 0 0 2px rgba(15,118,110,.3)}
+.cand img{display:block;width:100%;height:92px;object-fit:cover;background:#e9edf1}
+.cand span{display:block;padding:3px 6px;font-size:11px;color:#374151;line-height:1.3}
+.cand.none{display:grid;place-items:center;height:136px;font-size:13px;font-weight:600;color:#5b6876}
+.empty{color:#9a6a00;font-size:14px}
+.slot{margin-bottom:8px}.slot:last-child{margin-bottom:0}
+.slot>b{display:block;font-size:12.5px;color:#374151;margin-bottom:4px}
+.cand.none{height:auto;min-height:92px;width:90px}
+.cand img{height:80px}
+.cand{width:112px}
+a{color:#0b5a54}
+.warn{background:#fff7e0;border:1px solid #f0d27a;border-radius:10px;padding:10px 12px;font-size:14px;margin-top:10px}
+@media(max-width:640px){.item{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Fotoğraf Bulucu</h1>
+  <p class="sub">Her elementin İngilizce Wikipedia maddesindeki <b>ana fotoğrafını</b> (editörlerin seçtiği) ve Wikimedia Commons'taki diğer <b>serbest lisanslı</b> fotoğrafları bulur. İlk sıradaki, çoğu zaman en doğru olandır. <a href="index.html">← Siteye dön</a></p>
+
+  <div class="panel">
+    <b>Nasıl kullanılır?</b>
+    <ol style="margin:6px 0 0;padding-left:20px">
+      <li>İnternete bağlı bilgisayarında bu sayfayı aç ve <b>"Fotoğrafları ara"</b>ya bas (1-2 dakika sürer).</li>
+      <li>Her element için 3 yer var: <b>1) elementin kendisi</b>, <b>2) ve 3) kullanım alanı</b> (örn. demir için köprü, bakır için kablo). Çıkan fotoğraflardan <b>doğru olanı seç</b>. Uygun yoksa "Fotoğraf yok" seç. İkinci ve üçüncü fotoğraf isteğe bağlıdır.</li>
+      <li><b>"Seçilenleri indir"</b> ile bir zip al. İçindeki <code>images</code> klasörünü ve <code>credits.js</code> dosyasını sitenin klasörüne kopyala (üzerine yaz) ve GitHub'a yükle.</li>
+    </ol>
+    <p class="note">Yalnızca kamu malı, CC0, CC BY ve CC BY-SA lisanslı görseller gösterilir. Kaynak ve lisans bilgisi <code>credits.js</code> ile otomatik yazılır ve element sayfasında fotoğrafın altında görünür. Otomatik arama her zaman doğru fotoğrafı bulmaz: <b>seçtiğin görselin gerçekten o element olduğunu kendin kontrol et.</b></p>
+    <div class="warn" id="fileWarn" hidden>Bu sayfa <code>file://</code> ile açıldı. Bazı tarayıcılar bu durumda aramaya izin vermez. Çalışmazsa siteyi GitHub'da yayınladıktan sonra yayındaki adresten aç.</div>
+  </div>
+
+  <div class="bar-sticky">
+    <div class="bar">
+      <button class="btn primary" id="go" type="button">Fotoğrafları ara</button>
+      <progress id="prog" value="0" max="118" hidden></progress>
+      <span id="st"></span>
+      <span style="flex:1"></span>
+      <button class="btn" id="dl" type="button" disabled>Seçilenleri indir (.zip)</button>
+    </div>
+  </div>
+  <div id="list"></div>
+</div>
+
+<script src="data.js"></script>
+<script>
+(function(){
+'use strict';
+var API = 'https://commons.wikimedia.org/w/api.php';
+function $(id){return document.getElementById(id)}
+if(location.protocol==='file:') $('fileWarn').hidden=false;
+
+var R = {};   // z -> {pools:[main, use], sel:[i0,i1,i2], error}
+var ALLOWED = /^(public domain|pd\b|cc0|cc[ -]by(-sa)?\b)/i;
+function okLicense(l){
+  if(!l) return false;
+  if(/\b(nc|nd)\b|non-?commercial|no ?deriv|fair use|gfdl only/i.test(l)) return false;
+  return ALLOWED.test(l.trim());
+}
+function clean(html){
+  var d = new DOMParser().parseFromString(html||'','text/html');
+  return (d.body.textContent||'').replace(/\s+/g,' ').trim();
+}
+function extOf(mime){ return mime==='image/jpeg'?'jpg':mime==='image/png'?'png':mime==='image/webp'?'webp':null; }
+
+/* Kullanım fotoğrafı için arama sözcükleri (İngilizce). Olmayan elementlerde yalnızca 1. fotoğraf aranır. */
+var USE = {1:'hydrogen fuel cell car',2:'helium balloons',3:'lithium-ion battery',4:'James Webb Space Telescope mirror',5:'borosilicate glass laboratory',6:'diamond ring',7:'liquid nitrogen',8:'oxygen cylinder hospital',9:'fluoride toothpaste',10:'neon sign',11:'table salt',12:'magnesium ribbon burning',13:'aluminium foil',14:'silicon wafer',15:'safety matches',16:'sulfur Ijen crater',17:'swimming pool',18:'argon welding',19:'potash fertilizer',20:'limestone quarry',21:'scandium aluminium alloy',22:'titanium implant',23:'vanadium steel wrench',24:'chrome plated',25:'manganese nodules',26:'steel bridge',27:'cobalt blue glass',28:'nickel coin',29:'copper wire',30:'galvanized steel',31:'gallium melting hand',32:'germanium lens',33:'orpiment arsenic mineral',34:'selenium photocopier',35:'bromine ampoule',36:'krypton lamp',37:'rubidium atomic clock',38:'strontium fireworks red',39:'yttrium laser crystal',40:'cubic zirconia',41:'niobium MRI magnet',42:'molybdenum steel',43:'bone scan scintigraphy',44:'ruthenium',45:'catalytic converter',46:'catalytic converter',47:'silver jewelry',48:'nickel-cadmium battery',49:'touch screen',50:'tin can',51:'stibnite',52:'cadmium telluride solar panel',53:'iodine tincture',54:'xenon headlight',55:'caesium atomic clock',56:'barium sulfate x-ray',57:'camera lens',58:'ferrocerium lighter flint',59:'praseodymium glass',60:'neodymium magnet',62:'samarium-cobalt magnet',63:'euro banknote ultraviolet',64:'MRI scanner',68:'optical fiber',70:'ytterbium atomic clock',71:'PET scan',73:'tantalum capacitor',74:'tungsten filament light bulb',75:'jet engine turbine blade',76:'fountain pen nib',77:'spark plug',78:'platinum jewelry',79:'gold jewelry',80:'mercury thermometer',82:'lead-acid battery',83:'bismuth crystal',86:'radon detector',88:'radium watch dial',90:'gas mantle lantern',92:'nuclear power plant',94:'radioisotope thermoelectric generator',95:'smoke detector'};
+
+var WP = 'https://en.wikipedia.org/w/api.php';
+var META = '&prop=imageinfo&iiprop=url|mime|size|extmetadata&iiurlwidth=250&iiextmetadatafilter=LicenseShortName|Artist|AttributionRequired';
+function getJson(url){ return fetch(url).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }); }
+function pagesOf(j){ return (j.query && j.query.pages) ? Object.keys(j.query.pages).map(function(k){return j.query.pages[k]}) : []; }
+
+function toCand(p, e, curated, kw){
+  var ii = p.imageinfo && p.imageinfo[0]; if(!ii) return null;
+  var ext = extOf(ii.mime); if(!ext) return null;
+  if(!ii.width || ii.width<500) return null;
+  var md = ii.extmetadata||{}, lic = md.LicenseShortName && md.LicenseShortName.value;
+  if(!okLicense(lic) || !ii.thumburl) return null;
+  var title = p.title.replace(/^File:/,''), t = title.toLowerCase(), score = 0;
+  if(curated) score += 100;
+  if(t.indexOf(kw.toLowerCase())>=0) score+=2;
+  if(/sample|element|ingot|nugget|crystal|piece|metal/.test(t)) score+=1;
+  return {title:title,page:ii.descriptionurl,thumb:ii.thumburl,
+          full: ii.width>=960 ? ii.thumburl.replace(/\/\d+px-/,'/960px-') : ii.url,
+          ext:ext,lic:lic,curated:!!curated,score:score,
+          artist:clean(md.Artist && md.Artist.value)||'Wikimedia Commons katılımcısı'};
+}
+function leadImage(e){
+  var t = e.z===80 ? 'Mercury (element)' : e.en;
+  return getJson(WP+'?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=name&titles='+encodeURIComponent(t)).then(function(j){
+    var pg = pagesOf(j)[0]; if(!pg || !pg.pageimage) return null;
+    return getJson(API+'?action=query&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage)+META).then(function(j2){
+      var p2 = pagesOf(j2)[0]; return p2 ? toCand(p2,e,true,e.en) : null;
+    });
+  });
+}
+function commonsSearch(q, e, kw){
+  return getJson(API+'?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=25&gsrsearch='+encodeURIComponent(q+' filetype:bitmap')+META).then(function(j){
+    return pagesOf(j).map(function(p){ return toCand(p,e,false,kw); }).filter(Boolean);
+  });
+}
+function uniq(list){ var seen={}, out=[]; list.forEach(function(c){ if(c && !seen[c.title]){ seen[c.title]=1; out.push(c); } }); return out; }
+
+function search(e){
+  var errs = 0, calls = 0;
+  function safe(pr, dflt){ calls++; return pr.catch(function(){ errs++; return dflt; }); }
+  var useQ = USE[e.z];
+  return Promise.all([
+    safe(leadImage(e),null),
+    safe(commonsSearch(e.en+' element sample', e, e.en),[]),
+    useQ ? safe(commonsSearch(useQ, e, useQ.split(' ')[0]),[]) : Promise.resolve([])
+  ]).then(function(r){
+    if(errs===calls) throw new Error('ağa ulaşılamadı');
+    var main = uniq([r[0]].concat(r[1])).sort(function(a,b){return b.score-a.score}).slice(0,6);
+    var mainTitles = {}; main.forEach(function(c){ mainTitles[c.title]=1; });
+    var use = uniq(r[2]).filter(function(c){ return !mainTitles[c.title]; }).sort(function(a,b){return b.score-a.score}).slice(0,6);
+    return {pools:[main,use], sel:[main.length?0:-1, use.length?0:-1, -1]};
+  });
+}
+
+var SLOT = ['1. Elementin kendisi','2. Kullanım alanı','3. Kullanım alanı (isteğe bağlı)'];
+function slotPool(r,k){ return r.pools[k===0?0:1]; }
+function render(){
+  var host = $('list'); host.innerHTML='';
+  ELEMENTS.forEach(function(e){
+    var r = R[e.z]; if(!r) return;
+    var it = document.createElement('div'); it.className='item';
+    var h = document.createElement('div');
+    h.innerHTML = '<h3><span>'+e.z+'</span>'+e.s+'</h3><small>'+e.ad+' ('+e.en+')</small>';
+    it.appendChild(h);
+    var wrap = document.createElement('div');
+    if(r.error){ wrap.innerHTML='<div class="empty">Arama başarısız: '+r.error+'</div>'; }
+    else [0,1,2].forEach(function(k){
+      var pool = slotPool(r,k);
+      if(k>0 && !USE[e.z]) return;
+      var slot = document.createElement('div'); slot.className='slot';
+      slot.innerHTML = '<b>'+SLOT[k]+'</b>';
+      var c = document.createElement('div'); c.className='cands';
+      if(!pool.length){ c.innerHTML='<div class="empty">Uygun lisanslı fotoğraf bulunamadı. Kendin çekebilir ya da Commons\'ta elle arayabilirsin.</div>'; }
+      else {
+        pool.forEach(function(cd,i){
+          var b = document.createElement('button'); b.type='button'; b.className='cand'; b.setAttribute('aria-pressed', String(r.sel[k]===i));
+          b.innerHTML='<img loading="lazy" alt="" src="'+cd.thumb+'"><span>'+(cd.curated?'<b>Wikipedia ana fotoğrafı</b><br>':'')+cd.lic+'<br><a href="'+cd.page+'" target="_blank" rel="noopener">Commons sayfası</a></span>';
+          b.title = cd.title;
+          b.addEventListener('click', function(ev){ if(ev.target.tagName==='A') return; r.sel[k]=i; render(); });
+          c.appendChild(b);
+        });
+        var n = document.createElement('button'); n.type='button'; n.className='cand none'; n.setAttribute('aria-pressed', String(r.sel[k]===-1)); n.textContent='Fotoğraf yok';
+        n.addEventListener('click', function(){ r.sel[k]=-1; render(); });
+        c.appendChild(n);
+      }
+      slot.appendChild(c); wrap.appendChild(slot);
+    });
+    it.appendChild(wrap); host.appendChild(it);
+  });
+  var cnt = 0; ELEMENTS.forEach(function(e){ var r=R[e.z]; if(r && r.sel) r.sel.forEach(function(v){ if(v>=0) cnt++; }); });
+  $('dl').disabled = cnt===0; $('dl').textContent = 'Seçilenleri indir ('+cnt+' fotoğraf, .zip)';
+}
+
+$('go').addEventListener('click', function(){
+  var btn=this; btn.disabled=true; $('prog').hidden=false; $('prog').value=0;
+  var idx=0, done=0, active=0, MAXC=3;
+  function pump(){
+    while(active<MAXC && idx<ELEMENTS.length){
+      (function(e){
+        active++;
+        search(e).then(function(c){ R[e.z]=c; },function(err){ R[e.z]={pools:[[],[]],sel:[-1,-1,-1],error:err.message}; })
+        .then(function(){ active--; done++; $('prog').value=done; $('st').textContent=done+' / 118'; if(done%6===0||done===118) render(); if(done<118) pump(); else { btn.disabled=false; btn.textContent='Yeniden ara'; $('st').textContent='Bitti. Fotoğrafları kontrol et.'; render(); } });
+      })(ELEMENTS[idx++]);
+    }
+  }
+  pump();
+});
+
+/* ---- zip ---- */
+var CRC=(function(){var t=new Uint32Array(256);for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c>>>0}return t})();
+function crc32(b){var c=0xFFFFFFFF;for(var i=0;i<b.length;i++)c=CRC[(c^b[i])&255]^(c>>>8);return(c^0xFFFFFFFF)>>>0}
+function u16(v){return[v&255,(v>>>8)&255]} function u32(v){return[v&255,(v>>>8)&255,(v>>>16)&255,(v>>>24)&255]}
+function makeZip(files){
+  var parts=[],cen=[],off=0,enc=new TextEncoder(),d=new Date(),
+      tm=(d.getHours()<<11)|(d.getMinutes()<<5)|(d.getSeconds()>>1),dt=((d.getFullYear()-1980)<<9)|((d.getMonth()+1)<<5)|d.getDate();
+  files.forEach(function(f){
+    var nm=enc.encode(f.name),crc=crc32(f.data),sz=f.data.length;
+    var lh=new Uint8Array([].concat([0x50,0x4B,3,4],u16(20),u16(0x0800),u16(0),u16(tm),u16(dt),u32(crc),u32(sz),u32(sz),u16(nm.length),u16(0)));
+    parts.push(lh,nm,f.data); cen.push({nm:nm,crc:crc,sz:sz,off:off}); off+=lh.length+nm.length+sz;
+  });
+  var cs=off,cl=0;
+  cen.forEach(function(c){
+    var h=new Uint8Array([].concat([0x50,0x4B,1,2],u16(20),u16(20),u16(0x0800),u16(0),u16(tm),u16(dt),u32(c.crc),u32(c.sz),u32(c.sz),u16(c.nm.length),u16(0),u16(0),u16(0),u16(0),u32(0),u32(c.off)));
+    parts.push(h,c.nm); cl+=h.length+c.nm.length;
+  });
+  parts.push(new Uint8Array([].concat([0x50,0x4B,5,6],u16(0),u16(0),u16(files.length),u16(files.length),u32(cl),u32(cs),u16(0))));
+  return new Blob(parts,{type:'application/zip'});
+}
+
+$('dl').addEventListener('click', function(){
+  var btn=this; btn.disabled=true;
+  var jobs = [];
+  ELEMENTS.forEach(function(e){
+    var r=R[e.z]; if(!r || !r.sel) return;
+    r.sel.forEach(function(v,k){ if(v>=0){ var cd = slotPool(r,k)[v]; jobs.push({e:e,k:k,cd:cd,name:(k===0?String(e.z):e.z+'-'+(k+1))}); } });
+  });
+  var files=[], credits=[], i=0, failed=[], used={};
+  function step(){
+    if(i>=jobs.length){
+      var js = '// Fotoğraf kaynakları (Fotoğraf Bulucu ile otomatik üretildi)\nconst CREDITS = {\n'+credits.join('\n')+'\n};\n';
+      files.push({name:'credits.js', data:new TextEncoder().encode(js)});
+      var a=document.createElement('a'); a.href=URL.createObjectURL(makeZip(files)); a.download='foto-paketi.zip';
+      document.body.appendChild(a); a.click(); a.remove();
+      $('st').textContent = 'İndirildi: '+(files.length-1)+' fotoğraf.'+(failed.length?' İndirilemeyenler: '+failed.join(', '):'');
+      btn.disabled=false; render(); return;
+    }
+    var j=jobs[i++];
+    $('st').textContent='İndiriliyor… '+i+' / '+jobs.length;
+    fetch(j.cd.full).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.arrayBuffer(); }).then(function(ab){
+      files.push({name:'images/'+j.name+'.'+j.cd.ext, data:new Uint8Array(ab)});
+      credits.push('  '+JSON.stringify(j.name)+': '+JSON.stringify('Fotoğraf: '+j.cd.artist+', '+j.cd.lic+', Wikimedia Commons')+',');
+    }).catch(function(){ failed.push(j.name); }).then(step);
+  }
+  step();
+});
+})();
+</script>
+</body>
+</html>

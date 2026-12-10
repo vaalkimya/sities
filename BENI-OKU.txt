@@ -25,6 +25,12 @@ ADIM 3 — Fotoğrafları ve sesleri ekle
   atom numarası olacak (26.jpg, 26.mp3). Hepsi bitmeden de yayınlayabilirsin;
   eksik olanlarda "henüz eklenmedi" yazar. Sonradan ekleyebilirsin.
 
+FOTOĞRAF BULMA ARACI
+  foto-bul.html dosyasını (internete bağlıyken) aç. Wikipedia'daki element
+  fotoğrafını ve kullanım alanı fotoğraflarını bulur, sen seçersin, "indir" dersin.
+  Çıkan zip'teki images klasörünü ve credits.js dosyasını site klasörüne kopyala.
+  Her elementte 3 fotoğraf olabilir: 26.jpg, 26-2.jpg, 26-3.jpg
+
 ADIM 4 — Ücretsiz yayınla (GitHub Pages)
   1) github.com'da ücretsiz hesap aç. Kullanıcı adını dikkatli seç; adresin
      içinde görünecek.
