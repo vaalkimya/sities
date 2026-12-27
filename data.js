@@ -19,8 +19,9 @@ const ELEMENTS = [
 "sh":[
 1
 ],
-"k":"Evrenin en bol ve en hafif elementidir. Su (H₂O) ve tüm canlıların yapısında bulunur; yakıt hücrelerinde ve amonyak üretiminde kullanılır.",
-"d":"1766'da Henry Cavendish tanımladı. Adı 'su yapan' anlamına gelir."
+"k":"Evrendeki en hafif ve en bol elementtir. Nötr atomunda 1 proton ve 1 elektron bulunur; oda sıcaklığında renksiz, kokusuz, iki atomlu (H₂) ve çok kolay yanan bir gazdır. Amonyak ve gübre üretiminde, rafinerilerde, roketlerde ve yakıt hücrelerinde kullanılır. Tabloda 1A grubunda yazılsa da alkali metal değil, ametaldir.",
+"d":"1766'da İngiliz bilim insanı Henry Cavendish, metallerin asitle tepkimesinden çıkan gazı inceleyerek yanıcı bir gaz olduğunu gösterdi. Adını daha sonra Lavoisier verdi; Yunanca 'hydro' (su) ve 'genes' (oluşturan) sözcüklerinden gelir, yani 'su yapan' demektir.",
+"i":"Güneş ve diğer yıldızlar enerjilerini hidrojen çekirdeklerinin kaynaşmasıyla (füzyon) üretir."
 },
 {
 "z":2,
@@ -41,8 +42,9 @@ const ELEMENTS = [
 "sh":[
 2
 ],
-"k":"Soy gazdır, yanmaz ve havadan çok hafiftir. Balonlarda, MR cihazlarının soğutulmasında ve dalış tüplerinde kullanılır.",
-"d":"Önce 1868'de Güneş'in ışık tayfında görüldü; adı Yunanca 'helios' (güneş) sözcüğünden gelir. Normal basınçta soğutulsa bile katılaşmaz."
+"k":"Soy gazdır; tek atomlu, renksiz, kokusuz ve yanmayan bir gazdır. Son katmanı (1. katman) 2 elektronla doludur, bu yüzden bileşik yapmaz. Havadan çok hafif olduğu için balon ve hava gemilerinde, MR cihazlarındaki süper iletken mıknatısları soğutmada ve dalış tüplerinde oksijenle karışım olarak kullanılır.",
+"d":"1868'de güneş tutulmasını gözlemleyen bilim insanları (Janssen ve Lockyer) Güneş'in ışığında bilinmeyen bir sarı çizgi gördü. Element önce Güneş'te bulundu; Yunanca 'helios' (güneş) sözcüğünden adlandırıldı. 1895'te William Ramsay Dünya'da da bulunduğunu gösterdi.",
+"i":"Helyum soluyan kişinin sesi incelir; çünkü ses helyumda havadan daha hızlı yayılır."
 },
 {
 "z":3,
@@ -64,8 +66,9 @@ const ELEMENTS = [
 2,
 1
 ],
-"k":"En hafif metaldir, bıçakla kesilebilecek kadar yumuşaktır. Telefon ve elektrikli araç pillerinde kullanılır.",
-"d":"1817'de bulundu; adı Yunanca 'lithos' (taş) sözcüğünden gelir."
+"k":"Gümüşi renkli, en hafif metaldir; yoğunluğu sudan küçük olduğu için suda yüzer. Çok yumuşaktır, bıçakla kesilebilir ve alevi kırmızı renge boyar. Alkali metaldir, suyla tepkimeye girer. Telefon, bilgisayar ve elektrikli araçlardaki şarj edilebilir lityum-iyon pillerinde kullanılır.",
+"d":"1817'de İsveçli kimyager Johan August Arfwedson, petalit adlı mineralde yeni bir element olduğunu fark etti. Mineral (taş) içinde bulunduğu için Yunanca 'lithos' (taş) sözcüğünden adlandırıldı.",
+"i":"Bir cep telefonu pilinin içinde yalnızca birkaç gram lityum bulunur, ama dünyadaki pil üretimi bu elemente bağımlıdır."
 },
 {
 "z":4,
@@ -87,8 +90,9 @@ const ELEMENTS = [
 2,
 2
 ],
-"k":"Hafif ve çok sert bir metaldir. Uçak ve uzay araçlarında, X-ışını pencerelerinde kullanılır; bileşikleri zehirlidir.",
-"d":"1798'de Louis Vauquelin bulundu; adı beril mineralinden gelir (zümrüt de bir beril türüdür)."
+"k":"Hafif, çok sert ve gri renkli bir metaldir; erime noktası hafif metaller arasında yüksektir. Toprak alkali metaldir ama aynı zamanda amfoterdir (hem asitle hem bazla tepkime verir). Röntgen cihazı pencerelerinde, uçak ve uzay araçlarının parçalarında kullanılır. Berilyum tozu ve bileşikleri zehirlidir; solunmamalıdır.",
+"d":"1798'de Fransız kimyager Louis-Nicolas Vauquelin, beril ve zümrüt minerallerinde yeni bir element olduğunu gösterdi. Adı 'beril' mineralinden gelir. Saf metal ilk kez 1828'de elde edildi.",
+"i":"Zümrüt ve akuamarin gibi değerli taşlar, berilyum içeren beril mineralinin renkli türleridir."
 },
 {
 "z":5,
@@ -110,8 +114,9 @@ const ELEMENTS = [
 2,
 3
 ],
-"k":"Cam, seramik, temizlik ürünleri ve gübrelerde kullanılır. Türkiye, dünyanın en büyük bor rezervlerine sahip ülkesidir.",
-"d":"1808'de ayrıştırıldı; adı 'boraks' mineralinden gelir."
+"k":"Yarı metaldir; koyu renkli, sert ve kırılgandır. Bor bileşikleri (boraks, borik asit) cam ve seramik yapımında, ısıya dayanıklı borosilikat camlarda, temizlik maddelerinde, gübrelerde ve nükleer reaktörlerde nötron tutucu olarak kullanılır. Bitkiler için gerekli bir mikro besindir.",
+"d":"1808'de Fransız bilim insanları Gay-Lussac ve Thénard ile İngiliz Humphry Davy, bor bileşiklerinden elementi ayrı ayrı elde etti. Adı, Arapça 'burak' ve Farsça 'bûre' sözcüklerinden gelen 'boraks' mineralinden türemiştir.",
+"i":"Dünyadaki bor rezervlerinin çok büyük bir bölümü Türkiye'dedir (Eskişehir, Kütahya, Balıkesir, Bursa)."
 },
 {
 "z":6,
@@ -133,8 +138,9 @@ const ELEMENTS = [
 2,
 4
 ],
-"k":"Tüm canlıların temelidir. Elmas, grafit ve grafen gibi farklı biçimleri (allotroplar) vardır. Kömür, petrol ve doğal gazın ana bileşenidir.",
-"d":"Eski çağlardan beri bilinir; adı Latince 'carbo' (kömür) sözcüğünden gelir."
+"k":"Ametaldir ve bütün organik bileşiklerin temel elementidir; her atom 4 bağ yapabilir. Doğada elmas (çok sert, yalıtkan) ve grafit (yumuşak, elektriği iletir) gibi farklı biçimlerde bulunur; buna allotropi denir. Kömür, petrol, doğal gaz, plastik, kalem ucu ve karbon fiber başlıca kullanım alanlarıdır.",
+"d":"Karbon eski çağlardan beri (kurum ve odun kömürü olarak) bilinir. Adı Latince 'carbo' (kömür) sözcüğünden gelir. Lavoisier 1789'da bir element olarak sınıflandırdı.",
+"i":"Kurşun kalemin ucunda kurşun değil, grafit bulunur. Arkeologlar karbon-14 izotopuyla eski buluntuların yaşını hesaplar."
 },
 {
 "z":7,
@@ -156,8 +162,9 @@ const ELEMENTS = [
 2,
 5
 ],
-"k":"Havanın yaklaşık %78'ini oluşturur. Gübre, amonyak ve patlayıcı üretiminde kullanılır; sıvı azot soğutucu olarak kullanılır.",
-"d":"1772'de Daniel Rutherford tarafından ayrıştırıldı."
+"k":"Renksiz, kokusuz ve çok tepkimesiz bir gazdır (N₂); atomları üçlü bağla bağlıdır. Havanın yaklaşık %78'ini oluşturur. Amonyak ve gübre üretiminde, patlayıcılarda ve gıda paketlemede kullanılır. Sıvı azot (−196 °C) hızlı dondurma ve soğutma için kullanılır.",
+"d":"1772'de İskoç hekim Daniel Rutherford, havadan oksijen ve karbon dioksit uzaklaştırıldığında yanmayı ve solunumu desteklemeyen bir gaz kaldığını gösterdi. Türkçedeki 'azot' adı, Fransızca 'yaşamsız' anlamına gelen sözcükten gelir.",
+"i":"Azot canlılar için çok önemlidir: proteinlerde ve DNA'da bulunur. Bitkiler onu havadan değil, topraktaki bileşiklerinden alır."
 },
 {
 "z":8,
@@ -179,8 +186,9 @@ const ELEMENTS = [
 2,
 6
 ],
-"k":"Solunum ve yanma için gereklidir; havanın yaklaşık %21'ini oluşturur. Hastanelerde ve çelik üretiminde kullanılır.",
-"d":"1770'lerde Scheele ve Priestley birbirinden bağımsız olarak elde etti."
+"k":"Ametaldir; renksiz ve kokusuz iki atomlu (O₂) bir gazdır. Havanın yaklaşık %21'ini oluşturur. Solunum ve yanma için gereklidir, kuvvetli bir yükseltgendir. Hastanelerde, çelik üretiminde, kaynakta ve roket yakıtlarında kullanılır. Üç atomlu biçimi olan ozon (O₃) Dünya'yı mor ötesi ışınlardan korur.",
+"d":"1770'lerde İsveçli Carl Wilhelm Scheele ve İngiliz Joseph Priestley birbirinden bağımsız olarak oksijeni elde etti. Adı Lavoisier tarafından verildi: Yunanca 'oxys' (asit) ve 'genes' (oluşturan). Çünkü Lavoisier, bütün asitlerin oksijen içerdiğini sanıyordu.",
+"i":"Yer kabuğunda kütlece en bol bulunan elementtir (yaklaşık %46) ve su moleküllerinin kütlece %89'u oksijendir."
 },
 {
 "z":9,
@@ -202,8 +210,9 @@ const ELEMENTS = [
 2,
 7
 ],
-"k":"En aktif ametaldir. Diş macunlarında (florür), teflon üretiminde ve soğutucu gazlarda kullanılır.",
-"d":"1886'da Henri Moissan elde etti."
+"k":"Tablodaki en aktif ve en elektronegatif elementtir. Açık sarı renkli, keskin kokulu, çok zehirli bir gazdır (F₂). Halojendir. Diş macunlarında florür olarak, teflon (yapışmaz tava) yapımında, buzdolabı gazlarında ve uranyum zenginleştirmede kullanılır.",
+"d":"Flor bileşikleri uzun süre bilindi ama element çok aktif olduğu için ayrıştırılması zordu. 1886'da Fransız kimyager Henri Moissan, elektrolizle florü elde etti ve 1906'da Nobel Kimya Ödülü aldı. Adı 'akan' anlamına gelen Latince 'fluere'den, florit mineralinden gelir.",
+"i":"Diş minesindeki florür dişleri çürümeye karşı korur. Flor camı bile yakabilecek kadar aktiftir."
 },
 {
 "z":10,
@@ -225,8 +234,9 @@ const ELEMENTS = [
 2,
 8
 ],
-"k":"Soy gazdır; elektrik verildiğinde kırmızımsı turuncu ışık yayar. Neon tabelalarda kullanılır.",
-"d":"1898'de Ramsay ve Travers buldu; adı Yunanca 'yeni' anlamına gelir."
+"k":"Soy gazdır; renksiz, kokusuz ve tepkimeye girmeyen tek atomlu bir gazdır. Düşük basınçta elektrik akımı geçirildiğinde kırmızımsı turuncu ışık verir. Neon tabelalarda, reklam panolarında, yüksek gerilim göstergelerinde ve soğutucu sıvı olarak kullanılır.",
+"d":"1898'de İngiliz kimyagerler William Ramsay ve Morris Travers, sıvılaştırılmış havayı damıtarak neonu buldu. Adı Yunanca 'neos' (yeni) sözcüğünden gelir.",
+"i":"Tabelaların farklı renkleri farklı gazlardan ve camın boyasından gelir; yalnızca neon kırmızı-turuncu ışık verir."
 },
 {
 "z":11,
@@ -249,8 +259,9 @@ const ELEMENTS = [
 8,
 1
 ],
-"k":"Çok aktif bir alkali metaldir; su ile şiddetle tepkimeye girer. Sofra tuzunun (NaCl) bileşenidir; sokak lambalarına sarı ışık verir.",
-"d":"1807'de Humphry Davy elektrolizle elde etti."
+"k":"Gümüşi, yumuşak ve çok aktif bir alkali metaldir. Su ile şiddetle tepkimeye girip hidrojen gazı ve NaOH oluşturur; bu yüzden gazyağı altında saklanır. Alevi sarıya boyar. Sofra tuzunun (NaCl) bileşenidir; sokak lambalarında, sabun ve cam yapımında kullanılır.",
+"d":"1807'de İngiliz kimyager Humphry Davy, erimiş sodyum hidroksidi elektrolizle ayrıştırarak elementi ilk kez elde etti. Sembolü Na, Latince 'natrium' adından gelir.",
+"i":"Sinir ve kas hücrelerinin çalışması için sodyum iyonları gereklidir; insan vücudu tuzu bu yüzden ister."
 },
 {
 "z":12,
@@ -273,8 +284,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Hafif bir metaldir, parlak beyaz ışıkla yanar. Klorofilin merkezindeki atomdur; hafif alaşımlarda ve havai fişeklerde kullanılır.",
-"d":"1808'de Humphry Davy ayrıştırdı."
+"k":"Gümüşi beyaz, hafif bir toprak alkali metaldir. Havada parlak beyaz bir ışıkla yanar. Klorofil molekülünün merkezindeki atomdur. Hafif alaşımlarda (uçak, bisiklet, laptop kasası), havai fişeklerde, fotoğraf flaşlarında ve ilaç olarak (magnezyum sülfat, sütü magnezya) kullanılır.",
+"d":"1755'te İskoç Joseph Black magnezyanın ayrı bir madde olduğunu gösterdi; element 1808'de Humphry Davy tarafından ayrıştırıldı. Adı, Yunanistan'daki Magnesia bölgesinden gelir.",
+"i":"Bir yeşil yaprak, merkezinde magnezyum atomu bulunan klorofil sayesinde fotosentez yapar."
 },
 {
 "z":13,
@@ -297,8 +309,9 @@ const ELEMENTS = [
 8,
 3
 ],
-"k":"Hafif, korozyona dirençli ve iyi bir iletkendir. Uçak, içecek kutusu ve folyo yapımında kullanılır; geri dönüştürülebilir.",
-"d":"1825'te Hans Christian Ørsted ilk kez elde etti."
+"k":"Gümüşi, hafif ve yumuşak bir metaldir; ısı ve elektriği iyi iletir. Yüzeyinde ince bir oksit tabakası oluşturduğu için paslanmaz. Amfoter metaldir. Uçak, araç gövdesi, içecek kutusu, folyo ve elektrik hatlarında kullanılır. Geri dönüşüm, yeni üretime göre çok daha az enerji harcar.",
+"d":"1825'te Danimarkalı Hans Christian Ørsted alüminyumu ilk kez elde etti. Adı, Latince 'alumen' (şap) sözcüğünden gelir. Elektrolizle ucuz üretim yöntemi 1886'da bulundu (Hall-Héroult).",
+"i":"19. yüzyılda alüminyum altından daha değerliydi; III. Napolyon'un sofrasında en önemli konuklara alüminyum tabaklar verilirdi."
 },
 {
 "z":14,
@@ -321,8 +334,9 @@ const ELEMENTS = [
 8,
 4
 ],
-"k":"Yarı iletkendir; bilgisayar çipleri ve güneş panelleri bununla yapılır. Kum ve cam silisyum dioksit içerir.",
-"d":"1824'te Jöns Jacob Berzelius saf halde elde etti."
+"k":"Yarı metaldir; koyu gri, parlak ve kırılgandır. Yarı iletkendir; bu yüzden bilgisayar çipleri, transistörler ve güneş panelleri onunla yapılır. Silisyum dioksit (SiO₂) kum ve kuvarsın ana maddesidir; cam, çimento ve seramik yapımında kullanılır.",
+"d":"1824'te İsveçli Jöns Jacob Berzelius silisyumu saf olarak elde etti. Adı Latince 'silex' (çakmaktaşı) sözcüğünden gelir.",
+"i":"Silisyum yer kabuğunda oksijenden sonra en bol bulunan elementtir. Teknoloji merkezi Silicon Valley adını bu elementten alır."
 },
 {
 "z":15,
@@ -345,8 +359,9 @@ const ELEMENTS = [
 8,
 5
 ],
-"k":"DNA, ATP ve kemiklerin yapısında bulunur. Kibrit, gübre ve deterjan sanayisinde kullanılır.",
-"d":"1669'da Hennig Brand idrardan elde etti; adı 'ışık taşıyan' anlamına gelir."
+"k":"Ametaldir. Başlıca biçimleri beyaz fosfor (mumsu, çok zehirli, havada kendiliğinden yanar, bu yüzden su altında saklanır) ve kırmızı fosfor (daha kararlı, kibrit kutusunun yan yüzeyinde bulunur)'dur. DNA, ATP ve kemik-diş yapısında bulunur. Gübre, deterjan ve kibrit sanayisinde kullanılır.",
+"d":"1669'da Alman tüccar Hennig Brand, altın bulma umuduyla idrarı buharlaştırırken karanlıkta parlayan bir madde elde etti. Adı Yunanca 'phosphoros' (ışık taşıyan) sözcüğünden gelir.",
+"i":"Fosfor, kim tarafından bulunduğu bilinen ilk element olarak kabul edilir."
 },
 {
 "z":16,
@@ -369,8 +384,9 @@ const ELEMENTS = [
 8,
 6
 ],
-"k":"Sarı renkli katı bir ametaldir. Sülfürik asit üretiminde, lastiğin sertleştirilmesinde (vulkanizasyon) ve barutta kullanılır.",
-"d":"Eski çağlardan beri bilinir."
+"k":"Sarı renkli, kırılgan, suda çözünmeyen bir ametaldir. Doğada volkanik bölgelerde ve jips gibi minerallerde bulunur. Sülfürik asit (en çok üretilen sanayi kimyasalı), lastiğin sertleştirilmesi (vulkanizasyon), barut, kibrit ve ilaç yapımında kullanılır.",
+"d":"Kükürt eski çağlardan beri bilinir; Antik çağda dezenfeksiyon için yakılırdı. Lavoisier 1777'de element olduğunu belirtti. Latince 'sulphur' sözcüğünden gelir.",
+"i":"Çürük yumurta kokusu kükürdün kendisinden değil, kükürt içeren H₂S gazından gelir."
 },
 {
 "z":17,
@@ -393,8 +409,9 @@ const ELEMENTS = [
 8,
 7
 ],
-"k":"Zehirli, yeşilimsi sarı bir gazdır. Su dezenfeksiyonunda, sofra tuzunda (NaCl) ve PVC üretiminde kullanılır.",
-"d":"1774'te Carl Wilhelm Scheele buldu; adı Yunanca 'yeşilimsi sarı' anlamına gelir."
+"k":"Sarımsı yeşil renkli, keskin kokulu, zehirli bir gazdır (Cl₂); halojendir. Su ve havuzların dezenfeksiyonunda, çamaşır suyunda, PVC plastik yapımında kullanılır. Sodyumla birleşip sofra tuzunu (NaCl) oluşturur. Mide asidi (HCl) de klor içerir.",
+"d":"1774'te Carl Wilhelm Scheele klor gazını elde etti; 1810'da Humphry Davy bunun bir bileşik değil, element olduğunu gösterdi. Adı Yunanca 'chloros' (soluk yeşil) sözcüğünden gelir.",
+"i":"Birinci Dünya Savaşı'nda silah olarak kullanılması klorun tehlikesini gösterdi; bugün ise milyonlarca insanın içme suyunu güvenli kılar."
 },
 {
 "z":18,
@@ -417,8 +434,9 @@ const ELEMENTS = [
 8,
 8
 ],
-"k":"Soy gazdır, neredeyse hiçbir şeyle tepkimeye girmez. Ampullerde ve kaynak işlerinde koruyucu gaz olarak kullanılır.",
-"d":"1894'te Rayleigh ve Ramsay buldu; adı Yunanca 'tembel' anlamına gelir."
+"k":"Soy gazdır; renksiz, kokusuz, tepkimeye girmeyen bir gazdır. Havanın yaklaşık %0,93'ünü oluşturur ve havada en bol bulunan soy gazdır. Akkor lambalarda filamentin yanmasını önlemek için, kaynakta koruyucu gaz olarak ve çift camlı pencerelerde yalıtım için kullanılır.",
+"d":"1894'te Lord Rayleigh ve William Ramsay, havadan elde edilen azotun kimyasal yolla elde edilen azottan biraz daha ağır olduğunu fark etti ve yeni gazı buldu. Adı Yunanca 'argos' (tembel, işlemeyen) sözcüğünden gelir.",
+"i":"Hava soluduğumuzda her nefeste argon da çekeriz, ama vücudumuzla tepkimeye girmez."
 },
 {
 "z":19,
@@ -442,8 +460,9 @@ const ELEMENTS = [
 8,
 1
 ],
-"k":"Aktif bir alkali metaldir. Bitkiler ve sinir-kas sistemi için önemlidir; gübrelerde kullanılır. Muzda bol bulunur.",
-"d":"1807'de Humphry Davy elde etti."
+"k":"Gümüşi, yumuşak ve çok aktif bir alkali metaldir. Su ile şiddetle tepkimeye girer ve oluşan hidrojen alev alır. Alevi mor renge boyar. Bitkiler için temel bir besindir; gübrelerde (potas) kullanılır. Canlı hücrelerde sinir ve kas çalışması için gereklidir.",
+"d":"1807'de Humphry Davy, potas (bitki külünden elde edilen madde) bileşiğini elektrolizle ayrıştırıp potasyumu elde etti. İngilizce 'potassium' adı 'pot ash' (kül kabı) sözcüğünden, sembolü K ise Latince 'kalium' adından gelir.",
+"i":"Muz, patates ve baklagiller potasyum bakımından zengindir."
 },
 {
 "z":20,
@@ -467,8 +486,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Kemik ve dişlerin ana bileşenidir. Kireç taşı, mermer ve çimento yapımında kullanılır.",
-"d":"1808'de Humphry Davy ayrıştırdı; adı Latince 'calx' (kireç) sözcüğünden gelir."
+"k":"Gümüşi beyaz, yumuşakça bir toprak alkali metaldir; alevi turuncu-kırmızıya boyar. Kemik ve dişlerin ana bileşenidir; süt ürünlerinde bol bulunur. Kalsiyum karbonat (CaCO₃) kireç taşı, mermer ve tebeşir olarak bulunur; çimento, harç ve cam yapımında kullanılır.",
+"d":"1808'de Humphry Davy kireçten kalsiyum metalini elektrolizle ayırdı. Adı Latince 'calx' (kireç) sözcüğünden gelir.",
+"i":"Yumurta kabuğu, deniz kabukları ve mercanlar kalsiyum karbonattan oluşur."
 },
 {
 "z":21,
@@ -492,8 +512,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Hafif bir geçiş metalidir. Alüminyum alaşımlarına katılarak spor malzemelerinde ve uçak parçalarında kullanılır.",
-"d":"1879'da Lars Fredrik Nilson buldu; adı İskandinavya'dan gelir."
+"k":"Gümüşi beyaz, hafif bir geçiş metalidir. Alüminyuma az miktarda katıldığında alaşımı çok dayanıklı yapar; bisiklet, beyzbol sopası ve savaş uçağı parçalarında kullanılır. Stadyum aydınlatma lambalarında da yer alır. Nadir bulunduğu için pahalıdır.",
+"d":"1879'da İsveçli kimyager Lars Fredrik Nilson, nadir bir mineralde yeni bir element buldu. Mendeleyev bu elementin varlığını periyodik tablodan önceden tahmin etmişti. Adı İskandinavya'dan (Scandia) gelir.",
+"i":"Skandiyumun bulunması, Mendeleyev'in periyodik tablosunun doğru olduğunu gösteren en önemli kanıtlardan biri oldu."
 },
 {
 "z":22,
@@ -517,8 +538,9 @@ const ELEMENTS = [
 10,
 2
 ],
-"k":"Hafif, çok dayanıklı ve paslanmaz bir metaldir. Uçak, protez ve implant yapımında kullanılır.",
-"d":"1791'de William Gregor buldu; adı Yunan mitolojisindeki Titanlardan gelir."
+"k":"Gümüşi, hafif, çok sağlam ve paslanmaya dirençli bir geçiş metalidir. Vücutla uyumlu olduğu için diş implantı, kalça protezi ve vida gibi sağlık ürünlerinde; uçak ve roket yapımında kullanılır. Titanyum dioksit (TiO₂) beyaz boya, diş macunu ve güneş kremlerinde bulunur.",
+"d":"1791'de İngiliz William Gregor bir mineralde yeni bir element olduğunu fark etti; 1795'te Alman Martin Klaproth de elementi ayrıca buldu ve adını, Yunan mitolojisindeki güçlü Titanlardan verdi.",
+"i":"Titanyum çelik kadar dayanıklı ama yaklaşık yarısı kadar ağırdır."
 },
 {
 "z":23,
@@ -542,8 +564,9 @@ const ELEMENTS = [
 11,
 2
 ],
-"k":"Çeliği sert ve dayanıklı yapar; araç aksları ve el aletlerinde kullanılır.",
-"d":"1801'de bulundu, 1830'da yeniden keşfedildi; adı İskandinav tanrıçası Vanadis'ten gelir."
+"k":"Gümüşi gri, sert bir geçiş metalidir. Çeliğe katıldığında onu sert ve dayanıklı yapar; araç yayları ve aletler için kullanılır. Bileşiklerinde farklı değerlik alır ve her değerlikte farklı renkli çözeltiler verir (sarı, mavi, yeşil, mor). Büyük pillerde (vanadyum redoks pili) kullanılır.",
+"d":"1801'de Meksikalı Andrés Manuel del Río buldu, ama bunun krom olduğunu sanıp geri çekti. 1830'da İsveçli Nils Sefström yeniden buldu ve İskandinav güzellik tanrıçası Vanadis'in adını verdi.",
+"i":"Vanadyum bileşikleri renk değişimi gösterir; bu yüzden elemente güzellik tanrıçasının adı verilmiştir."
 },
 {
 "z":24,
@@ -567,8 +590,9 @@ const ELEMENTS = [
 13,
 1
 ],
-"k":"Parlak ve paslanmaz bir metaldir. Paslanmaz çelik ve krom kaplamada kullanılır; bileşikleri renklidir.",
-"d":"1797'de Louis Vauquelin buldu; adı Yunanca 'renk' anlamındaki sözcükten gelir."
+"k":"Gümüşi, parlak ve çok sert bir geçiş metalidir. Hava ile oksit tabakası oluşturarak paslanmaya karşı korunur. Demirin üzerine krom kaplama ve paslanmaz çelik (en az %10,5 krom) yapımında kullanılır. Bileşikleri renklidir; kromun bazı bileşikleri (Cr⁶⁺) zehirlidir.",
+"d":"1797'de Fransız Louis-Nicolas Vauquelin, Sibirya kırmızı kurşun cevherinden kromu elde etti. Adı Yunanca 'chroma' (renk) sözcüğünden gelir; çünkü bileşikleri çok renklidir.",
+"i":"Yakut kırmızı rengini, zümrüt de yeşil rengini içindeki az miktarda kromdan alır."
 },
 {
 "z":25,
@@ -592,8 +616,9 @@ const ELEMENTS = [
 13,
 2
 ],
-"k":"Çeliği sert ve dayanıklı yapar. Pillerde ve cam renklendirmede kullanılır.",
-"d":"1774'te Johan Gottlieb Gahn ayrıştırdı."
+"k":"Gümüşi gri, sert ve kırılgan bir geçiş metalidir. Çelik üretiminde çeliği sertleştirmek ve aşınmaya dayanıklı yapmak için katılır (raylar, kasa kapıları). Alkali pillerin yapımında ve potasyum permanganat (mor renkli çözelti, dezenfektan) olarak kullanılır. Vücutta enzimler için gereklidir.",
+"d":"1774'te İsveçli Johan Gottlieb Gahn manganezi cevherden ayırdı. Adı, manyetik özellikli taş anlamına gelen Latince 'magnes' ile ilişkilidir.",
+"i":"Okyanus tabanında manganez yumruları bulunur; gelecekte bu yataklardan maden çıkarılması tartışılır."
 },
 {
 "z":26,
@@ -617,8 +642,9 @@ const ELEMENTS = [
 14,
 2
 ],
-"k":"Dünya'nın çekirdeğinin ana bileşenidir. Çelik yapımında kullanılır; kanda oksijen taşıyan hemoglobinde bulunur. Nemli havada paslanır.",
-"d":"Eski çağlardan beri bilinir; 'Demir Çağı' adını ondan alır. Sembolü Latince 'ferrum'dan gelir."
+"k":"Gümüşi gri, sert ve mıknatıslanabilen bir geçiş metalidir. Nemli havada paslanır. Saf demir yumuşaktır; karbonla alaşımı çelik, bina, köprü, araç ve makine yapımında en çok kullanılan metaldir. Kandaki hemoglobinin merkezinde demir bulunur ve oksijen taşımayı sağlar. Dünya'nın çekirdeği büyük ölçüde demir ve nikelden oluşur.",
+"d":"Demir eski çağlardan beri bilinir; M.Ö. 1200'lerden sonra demir aletlerin yaygınlaşmasıyla 'Demir Çağı' başladı. Sembolü Fe, Latince 'ferrum' adından gelir. Anadolu'da Hititler demir işçiliğinde öncüdür.",
+"i":"Her insan vücudunda yaklaşık 4 gram demir vardır; bu bir çivi kadar demir demektir."
 },
 {
 "z":27,
@@ -642,8 +668,9 @@ const ELEMENTS = [
 15,
 2
 ],
-"k":"Mavi cam ve seramik boyalarında, manyetik alaşımlarda ve şarj edilebilir pillerde kullanılır. B12 vitamininin merkezindeki atomdur.",
-"d":"1735'te Georg Brandt ayrıştırdı."
+"k":"Gümüşi mavimsi, sert ve mıknatıslanabilen bir geçiş metalidir. Güçlü mıknatıslarda, uçak motoru alaşımlarında ve şarj edilebilir pillerde (özellikle lityum-iyon pil katodunda) kullanılır. Kobalt bileşikleri camı ve seramiği parlak mavi renge boyar. B12 vitamininin merkezinde kobalt vardır.",
+"d":"1735'te İsveçli kimyager Georg Brandt kobaltı ayırdı. Adı, Almanca 'Kobold' (madenlerdeki kötü cin) sözcüğünden gelir; madenciler cevherin bakıra benzeyip bakır vermediği için cinlerin işi sanırdı.",
+"i":"Eski Mısır'dan beri cam ve seramikteki derin 'kobalt mavisi' bu elementten gelir."
 },
 {
 "z":28,
@@ -667,8 +694,9 @@ const ELEMENTS = [
 16,
 2
 ],
-"k":"Paslanmaz çelik, madeni para ve pil yapımında kullanılır.",
-"d":"1751'de Axel Cronstedt buldu."
+"k":"Gümüşi beyaz, sert, parlak ve mıknatıslanabilen bir geçiş metalidir; paslanmaya dirençlidir. Paslanmaz çelik, madeni para, pil (Ni-Cd, Ni-MH) ve kaplama yapımında kullanılır. Katalizör olarak sıvı yağların hidrojenlenmesinde (margarin üretimi) kullanılır. Bazı insanlarda nikel alerjisi yapar.",
+"d":"1751'de İsveçli Axel Fredrik Cronstedt, bakır cevheri gibi görünen ama bakır vermeyen bir mineralden nikeli ayırdı. Adı, Almanca 'Kupfernickel' (bakır cini) sözcüğünden gelir.",
+"i":"Dünya'nın çekirdeği ve meteorlar demirle birlikte büyük oranda nikel içerir."
 },
 {
 "z":29,
@@ -692,8 +720,9 @@ const ELEMENTS = [
 18,
 1
 ],
-"k":"Elektriği ve ısıyı çok iyi iletir; kablo ve boru yapımında kullanılır. Havada zamanla yeşil renkli bir tabaka (patina) oluşturur.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'cuprum'dan (Kıbrıs adasından) gelir."
+"k":"Kırmızımsı renkli, yumuşak ve işlenebilir bir geçiş metalidir. Isıyı ve elektriği çok iyi iletir; elektrik kabloları, borular ve elektronik devrelerde en çok kullanılan metallerden biridir. Kalayla bronz, çinkoyla pirinç alaşımı yapar. Nemli havada zamanla yeşil bir tabaka (patina) oluşturur. Seyreltik asitlerle hidrojen açığa çıkarmaz.",
+"d":"Bakır eski çağlardan beri bilinir. Kıbrıs adasından çıkarıldığı için Latincesi 'cuprum' adını aldı, sembolü Cu buradan gelir. Bakır Çağı ve Bronz Çağı insanlığın metal işlemeye başladığı dönemlerdir.",
+"i":"Özgürlük Heykeli bakırdan yapılmıştır; yeşil rengi bakırın patinasıdır."
 },
 {
 "z":30,
@@ -717,8 +746,9 @@ const ELEMENTS = [
 18,
 2
 ],
-"k":"Demiri paslanmaktan korumak için kaplamada (galvanizleme) ve pillerde kullanılır. Pirinç (bakır–çinko alaşımı) yapımında yer alır.",
-"d":"1746'da Andreas Marggraf saf halde elde etti."
+"k":"Mavimsi gümüşi renkli bir geçiş metalidir. Demir ve çeliği paslanmadan korumak için kaplamada (galvaniz), pil yapımında ve pirinç (bakır-çinko alaşımı) yapımında kullanılır. Amfoter metaldir; hem asitlerle hem bazlarla tepkime verir. Çinko oksit güneş kremlerinde ve pomatlarda bulunur. Vücuttaki birçok enzim için gereklidir.",
+"d":"Çinko Hindistan'da ve Çin'de çok eski zamanlardan beri üretilirdi. 1746'da Alman Andreas Marggraf saf çinkoyu elde etti. Adı Almanca 'Zinke' (sivri uç, diş) sözcüğünden gelir.",
+"i":"Madeni para ve eski çatı kaplamalarında kullanılan çinko, havada incecik bir oksit tabakasıyla kendini korur."
 },
 {
 "z":31,
@@ -742,8 +772,9 @@ const ELEMENTS = [
 18,
 3
 ],
-"k":"Erime noktası çok düşüktür (yaklaşık 30 °C), elde tutulunca erir. LED ve yarı iletken üretiminde kullanılır.",
-"d":"1875'te Lecoq de Boisbaudran buldu; Mendeleyev bu elementin varlığını önceden tahmin etmişti."
+"k":"Gümüşi mavimsi, yumuşak bir metaldir. Erime noktası yalnızca 29,8 °C olduğu için avucumuzda erir. Galyum arsenür ve galyum nitrür gibi bileşikleri yarı iletkendir; LED'lerde, lazerlerde, hızlı elektronik devrelerde ve güneş pillerinde kullanılır.",
+"d":"1875'te Fransız kimyager Paul-Émile Lecoq de Boisbaudran, Mendeleyev'in 'eka-alüminyum' adıyla önceden tahmin ettiği elementi buldu. Adı, Fransa'nın Latince adı 'Gallia'dan gelir.",
+"i":"Galyum, su gibi katılaşırken genleşir; bu yüzden katısı kendi sıvısının üzerinde yüzer."
 },
 {
 "z":32,
@@ -767,8 +798,9 @@ const ELEMENTS = [
 18,
 4
 ],
-"k":"Yarı metaldir ve yarı iletken özellik gösterir. Fiber optik kablo ve kızılötesi lenslerde kullanılır.",
-"d":"1886'da Clemens Winkler buldu; Mendeleyev'in varlığını önceden tahmin ettiği elementlerdendir."
+"k":"Yarı metaldir; gri-beyaz, parlak ve kırılgandır. Yarı iletkendir. İlk transistörler germanyumdan yapıldı. Bugün fiber optik kablolarda, kızılötesi kamera mercekleri ve gece görüş cihazlarında, güneş pillerinde kullanılır.",
+"d":"1886'da Alman kimyager Clemens Winkler, bir gümüş cevherinde Mendeleyev'in 'eka-silisyum' diye tahmin ettiği elementi buldu. Adını, ülkesi Almanya'nın Latince adı 'Germania'dan verdi.",
+"i":"Mendeleyev, germanyumun yoğunluğunu ve özelliklerini keşfedilmeden 15 yıl önce neredeyse doğru tahmin etmişti."
 },
 {
 "z":33,
@@ -792,8 +824,9 @@ const ELEMENTS = [
 18,
 5
 ],
-"k":"Yarı metaldir; bileşikleri çok zehirlidir. Yarı iletkenlerde ve bazı alaşımlarda kullanılır.",
-"d":"Eski çağlardan beri bilinir."
+"k":"Yarı metaldir; gri, kırılgan ve zehirlidir. Bileşikleri tarih boyunca zehir olarak kullanıldı. Bugün galyum arsenür yarı iletkeni olarak elektronikte ve LED'lerde, ahşap koruyucu ve böcek ilacı olarak sınırlı ölçüde kullanılır. Bazı yer altı sularında doğal olarak bulunabilir.",
+"d":"Arsenik bileşikleri eski çağlardan beri bilinir. Elementi saf olarak ilk ayıran kişinin 13. yüzyılda Albertus Magnus olduğu kabul edilir. Adı Yunanca 'arsenikon' sözcüğünden gelir.",
+"i":"Arsenik, 'kralların zehri ve zehirlerin kralı' olarak anılırdı çünkü tadı ve kokusu yoktur."
 },
 {
 "z":34,
@@ -817,8 +850,9 @@ const ELEMENTS = [
 18,
 6
 ],
-"k":"Fotokopi makineleri ve güneş pillerinde kullanılır. Canlılar için az miktarda gereklidir, fazlası zehirlidir.",
-"d":"1817'de Berzelius buldu; adı Yunanca 'ay' (selene) sözcüğünden gelir."
+"k":"Ametaldir; gri veya kırmızı biçimleri vardır. Işık altında elektrik iletkenliği artar; bu özellik fotokopi makinelerinde ve ışık sensörlerinde kullanılır. Camı kırmızı renge boyar veya yeşil rengini giderir. Şampuanlarda kepek önleyici olarak bulunur. Az miktarı canlılar için gereklidir, fazlası zehirlidir.",
+"d":"1817'de İsveçli Jöns Jacob Berzelius, sülfürik asit fabrikasında bir tortuda yeni bir element buldu. Kimyasal olarak tellüre (adı 'Dünya' anlamına gelir) benzediği için Yunanca 'selene' (Ay) sözcüğünden adlandırdı.",
+"i":"Brezilya cevizi selenyum bakımından en zengin besinlerden biridir."
 },
 {
 "z":35,
@@ -842,8 +876,9 @@ const ELEMENTS = [
 18,
 7
 ],
-"k":"Oda sıcaklığında sıvı olan iki elementten biridir (diğeri cıvadır). Kırmızımsı kahverengidir ve kötü kokar. Alev geciktirici maddelerde kullanılır.",
-"d":"1826'da Antoine Balard buldu; adı Yunanca 'kötü koku' anlamına gelir."
+"k":"Oda sıcaklığında sıvı olan tek ametaldir. Koyu kırmızımsı kahverengi, ağır kokulu ve zehirli buharlar çıkarır. Halojendir. Yangın geciktiriciler, tarım ilaçları, ilaç sanayisi ve fotoğraf filmi yapımında (gümüş bromür) kullanılır.",
+"d":"1826'da Fransız Antoine Jérôme Balard, deniz suyu tuzlarından bromu buldu; Alman Carl Löwig de aynı zamanlarda elde etti. Adı Yunanca 'bromos' (kötü koku) sözcüğünden gelir.",
+"i":"Oda koşullarında sıvı olan yalnızca iki element vardır: brom ve cıva."
 },
 {
 "z":36,
@@ -867,8 +902,9 @@ const ELEMENTS = [
 18,
 8
 ],
-"k":"Soy gazdır. Flaş lambalarında ve bazı özel aydınlatmalarda kullanılır.",
-"d":"1898'de Ramsay ve Travers buldu; adı 'gizli' anlamına gelir."
+"k":"Soy gazdır; renksiz, kokusuz ve tepkimeye çok isteksiz bir gazdır. Fotoğraf flaşlarında, yüksek hızlı flaş lambalarında, bazı lazerlerde ve enerji tasarruflu floresan lambalarda kullanılır. Havada çok az bulunur.",
+"d":"1898'de William Ramsay ve Morris Travers, sıvı havanın damıtılmasından kalan kısımda kriptonu buldu. Adı Yunanca 'kryptos' (gizli) sözcüğünden gelir.",
+"i":"1960'tan 1983'e kadar bir metrenin uzunluğu, kripton-86 atomunun yaydığı turuncu ışığın dalga boyu ile tanımlandı."
 },
 {
 "z":37,
@@ -893,8 +929,9 @@ const ELEMENTS = [
 8,
 1
 ],
-"k":"Çok aktif bir alkali metaldir. Atom saatlerinde ve bilimsel araştırmalarda kullanılır.",
-"d":"1861'de Bunsen ve Kirchhoff ışık tayfıyla buldu; kırmızı tayf çizgisinden adını alır."
+"k":"Yumuşak, gümüşi beyaz ve çok aktif bir alkali metaldir. Havada kendiliğinden tutuşabilir, suyla patlayarak tepkimeye girer. Alevi kırmızımsı mora boyar. Atom saatlerinde, özel camlarda ve araştırmalarda kullanılır.",
+"d":"1861'de Alman Robert Bunsen ve Gustav Kirchhoff, spektroskop ile bir mineral suyunun ışığında iki koyu kırmızı çizgi gördü ve yeni bir element buldu. Adı Latince 'rubidus' (koyu kırmızı) sözcüğünden gelir.",
+"i":"Rubidyum, sezyumdan sonra spektroskopi ile bulunan ikinci elementtir."
 },
 {
 "z":38,
@@ -919,8 +956,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Havai fişeklere parlak kırmızı renk verir.",
-"d":"1790'da Adair Crawford buldu; adı İskoçya'daki Strontian köyünden gelir."
+"k":"Yumuşak, gümüşi bir toprak alkali metaldir. Havada hızla matlaşır. Alevi parlak kırmızıya boyar; bu yüzden havai fişeklerde ve işaret fişeklerinde kullanılır. Eski tüplü televizyon camlarında ve bazı mıknatıslarda yer alır.",
+"d":"1790'da İskoçya'daki Strontian köyünde bulunan bir mineral inceleniyordu; elementi 1808'de Humphry Davy elektrolizle ayırdı. Adı bu köyün adından gelir.",
+"i":"Stronsiyumun radyoaktif izotopu (Sr-90) nükleer kazalardan sonra kemiklerde birikebildiği için takip edilir."
 },
 {
 "z":39,
@@ -945,8 +983,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"LED'lerde, lazerlerde ve eski renkli televizyon ekranlarında kullanılır.",
-"d":"1794'te Johan Gadolin buldu; adı İsveç'teki Ytterby kasabasından gelir."
+"k":"Gümüşi, yumuşak bir geçiş metalidir. Bileşikleri LED'lerin beyaz ışığında, lazerlerde (YAG), süper iletkenlerde ve eski renkli televizyonların kırmızı rengi için kullanılır. Ayrıca seramik ve özel camlara katılır.",
+"d":"1794'te Finlandiyalı kimyager Johan Gadolin, İsveç'in Ytterby köyündeki bir madenden çıkan mineralde yeni bir toprak (oksit) buldu. Elementin adı bu köyden gelir.",
+"i":"Ytterby madeni dört elemente adını vermiştir: itriyum, iterbiyum, terbiyum ve erbiyum."
 },
 {
 "z":40,
@@ -971,8 +1010,9 @@ const ELEMENTS = [
 10,
 2
 ],
-"k":"Korozyona çok dayanıklıdır; nükleer reaktörlerde yakıt çubuğu kaplamasında kullanılır.",
-"d":"1789'da Martin Klaproth buldu."
+"k":"Gümüşi beyaz, sert ve korozyona çok dirençli bir geçiş metalidir. Nötronları az soğurduğu için nükleer reaktörlerde yakıt çubuklarının kılıfı olarak kullanılır. Kimya sanayi kapları, cerrahi aletler ve zirkonya (yapay elmas olarak bilinen taş) yapımında da kullanılır.",
+"d":"1789'da Alman Martin Heinrich Klaproth, zirkon mineralinde yeni bir element olduğunu gösterdi. Adı, Arapça 'zargun' (altın rengi) sözcüğünden gelen 'zirkon' mineralinden türemiştir.",
+"i":"Zirkon kristalleri, Dünya'daki en eski mineraller arasındadır (yaklaşık 4,4 milyar yıl)."
 },
 {
 "z":41,
@@ -997,8 +1037,9 @@ const ELEMENTS = [
 12,
 1
 ],
-"k":"Süper iletken mıknatıslarda (MR cihazları) ve özel çelik alaşımlarında kullanılır.",
-"d":"1801'de Charles Hatchett buldu; adı Yunan mitolojisindeki Niobe'den gelir."
+"k":"Gümüşi gri, yumuşak bir geçiş metalidir. Düşük sıcaklıklarda süper iletken olabilir; bu özellik MR cihazlarında ve parçacık hızlandırıcılarındaki mıknatıslarda kullanılır. Çeliğe katıldığında çeliği güçlendirir (boru hatları, jet motorları).",
+"d":"1801'de İngiliz Charles Hatchett, bir mineralde 'kolumbiyum' adıyla bu elementi buldu. Daha sonra Heinrich Rose bağımsız olarak buldu ve Yunan mitolojisindeki Tantalos'un kızı Niobe'den 'niyobyum' adını verdi.",
+"i":"Dünyadaki niyobyum rezervinin büyük bölümü Brezilya'dadır."
 },
 {
 "z":42,
@@ -1023,8 +1064,9 @@ const ELEMENTS = [
 13,
 1
 ],
-"k":"Çeliği yüksek sıcaklığa dayanıklı yapar. Canlılarda bazı enzimlerin bileşenidir.",
-"d":"1778'de Carl Wilhelm Scheele tanımladı."
+"k":"Gümüşi gri, çok sert ve erime noktası çok yüksek bir geçiş metalidir. Çeliğe katılarak ısıya ve aşınmaya dayanıklı alaşımlar (krom-molibden çelik) yapar; uçak, otomobil ve boru hatlarında kullanılır. Molibden disülfür (MoS₂) kayganlaştırıcı olarak kullanılır. Bitkilerde azot bağlanmasına yardım eden enzimlerde bulunur.",
+"d":"1778'de İsveçli Carl Wilhelm Scheele molibdenit mineralinin kurşun cevheri olmadığını, yeni bir element içerdiğini gösterdi. 1781'de Peter Hjelm saf metali elde etti. Adı Yunanca 'molybdos' (kurşun) sözcüğünden gelir.",
+"i":"Molibden, eski çağlarda kurşunla karıştırılan bir mineralde gizlenmişti."
 },
 {
 "z":43,
@@ -1049,8 +1091,9 @@ const ELEMENTS = [
 13,
 2
 ],
-"k":"Laboratuvarda üretilen ilk element olarak bilinir. Tıpta görüntüleme (sintigrafi) için kullanılır; radyoaktiftir.",
-"d":"1937'de Perrier ve Segrè elde etti; adı Yunanca 'yapay' anlamına gelir."
+"k":"Tabloda yapay olarak elde edilen ilk elementtir. Kararlı izotopu yoktur; hepsi radyoaktiftir. Teknesyum-99m izotopu tıpta kemik, kalp ve beyin görüntülemesinde çok yaygın kullanılır. Yarılanma süresi yaklaşık 6 saattir.",
+"d":"Bu element, 1937'de İtalyan Carlo Perrier ve Emilio Segrè tarafından siklotronda hızlandırılmış parçacıklarla bombardıman edilen molibdenden elde edildi. Adı Yunanca 'technetos' (yapay) sözcüğünden gelir.",
+"i":"Teknesyum Dünya'da doğal olarak neredeyse hiç yoktur; ama bazı yıldızlarda tespit edilmiştir."
 },
 {
 "z":44,
@@ -1075,8 +1118,9 @@ const ELEMENTS = [
 15,
 1
 ],
-"k":"Platin grubu bir metaldir. Elektronik ve sert alaşımlarda kullanılır.",
-"d":"1844'te Karl Klaus buldu; adı Rusya'nın Latince adı 'Ruthenia'dan gelir."
+"k":"Gümüşi beyaz, sert ve kırılgan bir geçiş metalidir; platin grubuna aittir. Elektronik kontaklarda, sert kaplamalarda, kalem uçlarında ve kimyasal tepkimelerde katalizör olarak kullanılır. Platin ve paladyuma katıldığında onları sertleştirir.",
+"d":"1844'te Rusya'daki Kazan Üniversitesi'nde Karl Ernst Claus bu elementi platin cevherinden ayırdı. Adı, Rusya'nın Latince adı 'Ruthenia'dan gelir.",
+"i":"Rutenyum, platin grubu elementlerinin en son bulunanıdır."
 },
 {
 "z":45,
@@ -1101,8 +1145,9 @@ const ELEMENTS = [
 16,
 1
 ],
-"k":"Çok pahalı bir metaldir. Arabaların katalitik konvertörlerinde ve parlak kaplamalarda kullanılır.",
-"d":"1803'te William Wollaston buldu; adı Yunanca 'gül rengi' anlamına gelir."
+"k":"Gümüşi beyaz, sert ve çok nadir bir platin grubu metalidir. Otomobillerin egzoz sistemindeki katalitik konvertörde zararlı gazları dönüştürmek için kullanılır. Işığı çok iyi yansıttığı için aynalarda ve takıların kaplamasında (beyaz altın) kullanılır. Dünyanın en pahalı metallerinden biridir.",
+"d":"1803'te İngiliz William Hyde Wollaston, platin cevherini işlerken bu elementi buldu. Adı, tuzlarının gül rengi olması nedeniyle Yunanca 'rhodon' (gül) sözcüğünden gelir.",
+"i":"Rodyum, altından ve platinden çok daha pahalı olabilir."
 },
 {
 "z":46,
@@ -1126,8 +1171,9 @@ const ELEMENTS = [
 18,
 18
 ],
-"k":"Katalitik konvertörlerde ve hidrojen depolamada kullanılır.",
-"d":"1803'te William Wollaston buldu."
+"k":"Gümüşi beyaz, yumuşak ve platin grubuna ait bir geçiş metalidir. Kendi hacminin yüzlerce katı hidrojen gazı soğurabilir. Katalitik konvertörlerde, elektronik devrelerde, diş dolgularında, takılarda ve organik kimyadaki tepkimelerde katalizör olarak kullanılır.",
+"d":"1803'te William Hyde Wollaston paladyumu buldu. Adını, aynı yıllarda keşfedilen Pallas asteroidinden verdi; asteroid de Yunan mitolojisindeki Pallas Athena'dan adını alır.",
+"i":"Paladyum, hidrojenden oluşan yakıt hücreleri ve hidrojen depolama araştırmalarında önemlidir."
 },
 {
 "z":47,
@@ -1152,8 +1198,9 @@ const ELEMENTS = [
 18,
 1
 ],
-"k":"Elektriği ve ısıyı en iyi ileten metaldir. Takı, ayna ve elektronikte kullanılır; bakterileri öldürücü etkisi vardır.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'argentum'dan gelir."
+"k":"Parlak beyaz renkli bir geçiş metalidir; ısıyı ve elektriği tüm metaller arasında en iyi ileten metaldir. Yarı soy metaldir. Takı, çatal-kaşık, ayna, madeni para, elektronik kontaklar, güneş pilleri ve fotoğraf filmlerinde kullanılır. Bakterileri öldürdüğü için bazı yara örtülerinde ve su arıtmada da yer alır. Havada kükürtlü gazlarla karardığı için eski gümüşler kararır.",
+"d":"Gümüş eski çağlardan beri bilinir ve işlenir. Sembolü Ag, Latince 'argentum' adından gelir.",
+"i":"Arjantin'in adı Latince 'argentum' (gümüş) sözcüğünden gelir."
 },
 {
 "z":48,
@@ -1178,8 +1225,9 @@ const ELEMENTS = [
 18,
 2
 ],
-"k":"Şarj edilebilir pillerde (Ni-Cd) kullanılır; çok zehirlidir.",
-"d":"1817'de Friedrich Stromeyer buldu."
+"k":"Gümüşi mavimsi, yumuşak bir geçiş metalidir. Nikel-kadmiyum (Ni-Cd) şarj edilebilir pillerde, kaplamada ve sarı-kırmızı pigmentlerde kullanılır. Çok zehirlidir ve çevreye karışması tehlikelidir; bu nedenle kullanımı sınırlandırılmaktadır.",
+"d":"1817'de Alman Friedrich Stromeyer, çinko karbonat içindeki bir kirlilik olarak kadmiyumu buldu. Adı, çinko cevheri anlamına gelen Latince 'cadmia' sözcüğünden gelir.",
+"i":"Pil atıkları ayrı toplanır çünkü kadmiyum gibi ağır metaller toprağa ve suya karışabilir."
 },
 {
 "z":49,
@@ -1204,8 +1252,9 @@ const ELEMENTS = [
 18,
 3
 ],
-"k":"Dokunmatik ekran ve LCD cam kaplamalarında kullanılır.",
-"d":"1863'te Reich ve Richter buldu; ışık tayfındaki çivit mavisi çizgiden adını alır."
+"k":"Çok yumuşak, gümüşi beyaz bir metaldir; bıçakla kolayca kesilir ve eğilirken çıtırtı sesi çıkarır. Erime noktası düşüktür (157 °C). İndiyum kalay oksit (ITO), telefon, tablet ve televizyon ekranlarında şeffaf iletken katman olarak kullanılır. Lehimlerde ve yarı iletkenlerde de bulunur.",
+"d":"1863'te Alman Ferdinand Reich ve Hieronymus Richter, çinko cevherinin spektrumunda parlak çivit mavisi bir çizgi gördü. Adı, çivit (indigo) renginden gelir.",
+"i":"Dokunmatik ekranların şeffaf ve iletken katmanı indiyumdan yapılır."
 },
 {
 "z":50,
@@ -1230,8 +1279,9 @@ const ELEMENTS = [
 18,
 4
 ],
-"k":"Konserve kutularının kaplanmasında ve lehim yapımında kullanılır. Bakırla alaşımı tunçtur.",
-"d":"Eski çağlardan beri bilinir (Tunç Çağı); sembolü Latince 'stannum'dan gelir."
+"k":"Gümüşi beyaz, yumuşak ve işlenebilir bir metaldir. Paslanmaya karşı dirençli olduğu için çelik üzerine kaplanarak teneke (konserve kutusu) yapılır. Lehimde (kalay-kurşun) ve bakırla alaşım yaparak bronzda kullanılır. Amfoter metaldir. Çok soğukta kırılgan gri bir biçime dönüşebilir (kalay vebası).",
+"d":"Kalay eski çağlardan beri bilinir; bakırla birleştirilip bronz yapılması insanlık tarihinde Bronz Çağı'nı başlattı. Sembolü Sn, Latince 'stannum' adından gelir.",
+"i":"Bronz, bakır ve kalay alaşımıdır; Bronz Çağı bu alaşım sayesinde adını almıştır."
 },
 {
 "z":51,
@@ -1256,8 +1306,9 @@ const ELEMENTS = [
 18,
 5
 ],
-"k":"Yarı metaldir. Akü kurşununu sertleştirir; alev geciktiricilerde kullanılır.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'stibium'dan gelir."
+"k":"Yarı metaldir; gümüşi mavimsi, parlak ve kırılgandır. Kurşunla alaşımı sertleştirir; araç akülerinde ve mermi çekirdeklerinde kullanılır. Alev geciktiricilerde ve yarı iletkenlerde bulunur. Bileşikleri zehirlidir.",
+"d":"Antimon bileşikleri eski Mısır'da göz makyajı için kullanıldı. Metal olarak 15. yüzyıldan itibaren bilinir. Sembolü Sb, Latince 'stibium' adından gelir.",
+"i":"Eski Mısır'da göz kenarı boyası (sürme) olarak antimon bileşikleri kullanılırdı."
 },
 {
 "z":52,
@@ -1282,8 +1333,9 @@ const ELEMENTS = [
 18,
 6
 ],
-"k":"Güneş panellerinde ve yarı iletkenlerde kullanılır.",
-"d":"1782'de Franz-Joseph Müller buldu; adı Latince 'tellus' (yeryüzü) sözcüğünden gelir."
+"k":"Yarı metaldir; gümüşi beyaz, kırılgan ve yarı iletkendir. Kadmiyum tellür, ince film güneş panellerinde kullanılır. Çelik ve bakır alaşımlarını işlenmeyi kolaylaştırmak için, ayrıca termoelektrik cihazlarda kullanılır. Kokusu sarımsağa benzer.",
+"d":"1782'de Macar-Avusturyalı Franz-Joseph Müller von Reichenstein, Romanya'daki bir altın cevherinde bu elementi buldu; 1798'de Klaproth ona Latince 'tellus' (Dünya) sözcüğünden adını verdi.",
+"i":"Tellür çok az miktarda bile vücuttan sarımsak benzeri kötü bir koku yaymaya yol açar."
 },
 {
 "z":53,
@@ -1308,8 +1360,9 @@ const ELEMENTS = [
 18,
 7
 ],
-"k":"Tiroid hormonları için gereklidir; sofra tuzuna eklenir. Yara antiseptiği olarak kullanılır. Isıtılınca mor buhar çıkarır.",
-"d":"1811'de Bernard Courtois buldu; adı Yunanca 'mor' anlamına gelir."
+"k":"Halojendir. Oda sıcaklığında koyu gri-mor renkli, parlak bir katıdır; ısıtılınca sıvı hâle geçmeden mor buhar verir (süblimleşir). Antiseptik olarak (tentürdiyot, povidon iyot) yaralarda kullanılır. İyotlu sofra tuzunda bulunur. Tiroit bezinin hormon üretmesi için gereklidir.",
+"d":"1811'de Fransız Bernard Courtois, deniz yosunu külünden sodyum bileşiklerini ayırırken sülfürik asit ekleyince mor buharlar çıktığını gördü. Adı, Yunanca 'iodes' (mor) sözcüğünden gelir.",
+"i":"Eksikliği guatr hastalığına yol açtığı için birçok ülkede sofra tuzuna iyot eklenir."
 },
 {
 "z":54,
@@ -1334,8 +1387,9 @@ const ELEMENTS = [
 18,
 8
 ],
-"k":"Soy gazdır. Ksenon farlarda, flaş lambalarında ve uzay aracı iyon motorlarında kullanılır.",
-"d":"1898'de Ramsay ve Travers buldu; adı 'yabancı' anlamına gelir."
+"k":"Soy gazdır; renksiz, kokusuz ve havadan yaklaşık beş kat ağırdır. Arabaların ve projektörlerin güçlü ksenon farlarında, flaş lambalarında, bazı anestezilerde ve uzay araçlarının iyon motorlarında kullanılır. Çok özel koşullarda flor gibi elementlerle bileşik yapabilen soy gazlardandır.",
+"d":"1898'de William Ramsay ve Morris Travers sıvı havadaki kalıntıdan ksenonu buldu. Adı Yunanca 'xenos' (yabancı) sözcüğünden gelir.",
+"i":"Ksenon, 1962'de bileşik yaptığı gösterilen ilk soy gazdır; bu keşif soy gazlar hakkındaki bilgileri değiştirdi."
 },
 {
 "z":55,
@@ -1361,8 +1415,9 @@ const ELEMENTS = [
 8,
 1
 ],
-"k":"Çok aktif bir alkali metaldir. Atom saatlerinde kullanılır; saniyenin tanımı bu elementin atomuna dayanır.",
-"d":"1860'da Bunsen ve Kirchhoff buldu; adı Latince 'gök mavisi' anlamına gelir."
+"k":"Altın sarısı parlaklığında, çok yumuşak ve tablodaki en aktif metallerden biridir. Erime noktası yaklaşık 28,5 °C'dir; sıcak bir günde sıvı olabilir. Su ile patlayarak tepkime verir. Atom saatlerinde kullanılır; bir saniyenin tanımı sezyum-133 atomunun yaydığı ışıkla yapılır.",
+"d":"1860'ta Bunsen ve Kirchhoff, spektroskopla mineral suyunun ışığında iki parlak mavi çizgi gördü ve sezyumu buldu. Adı, Latince 'caesius' (gök mavisi) sözcüğünden gelir.",
+"i":"Dünyadaki en doğru saatler sezyum atomu titreşimlerine dayanır."
 },
 {
 "z":56,
@@ -1388,8 +1443,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Bileşiklerinden baryum sülfat, mide-bağırsak röntgenlerinde kullanılır; havai fişeklere yeşil renk verir.",
-"d":"1808'de Humphry Davy elde etti; adı Yunanca 'ağır' anlamına gelir."
+"k":"Gümüşi beyaz, yumuşak bir toprak alkali metaldir; havada kolay oksitlenir. Alevi yeşile boyar; havai fişeklerde kullanılır. Baryum sülfat suda çözünmediği için mide-bağırsak röntgeninde kontrast madde olarak kullanılır. Çözünen baryum bileşikleri zehirlidir.",
+"d":"1774'te Carl Wilhelm Scheele baryum oksidi buldu; elementi 1808'de Humphry Davy elektrolizle ayırdı. Adı Yunanca 'barys' (ağır) sözcüğünden gelir.",
+"i":"Baryum sülfat, çözünmediği için güvenle içilebilir; röntgende yutulduğunda sindirim yolunu gösterir."
 },
 {
 "z":57,
@@ -1415,8 +1471,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Kamera lenslerinde, hibrit araç pillerinde ve çakmak taşlarında kullanılır.",
-"d":"1839'da Carl Mosander buldu; adı 'gizli kalmış' anlamına gelir."
+"k":"Lantanit serisinin ilk elementidir. Gümüşi beyaz, yumuşak bir metaldir; havada hızla kararır. Hibrit araçların pillerinde (nikel-metal hidrür), kamera lenslerinde ve camlarda kullanılır. Petrol rafinerilerinde katalizör olarak da kullanılır.",
+"d":"1839'da İsveçli Carl Gustaf Mosander, seryum cevherinde yeni bir element olduğunu fark etti. Adı Yunanca 'lanthanein' (gizli kalmak) sözcüğünden gelir.",
+"i":"Lantan 'gizli kalan' element olarak adlandırıldı; çünkü seryum içinde uzun süre fark edilmedi."
 },
 {
 "z":58,
@@ -1442,8 +1499,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Çakmak taşlarında, cam parlatmada ve katalizörlerde kullanılır.",
-"d":"1803'te bulundu; adı cüce gezegen Ceres'ten gelir."
+"k":"Lantanitlerin en bol bulunanıdır. Gümüşi, yumuşak bir metaldir. Çakmak taşı (seryum-demir alaşımı) yapımında, cam parlatmada, katalitik konvertörlerde ve renk gidermede kullanılır. Havada yüzeyi tutuşabilir.",
+"d":"1803'te Berzelius ve Hisinger ile Klaproth birbirinden bağımsız olarak seryumu buldu. Adı, o yıllarda bulunan Ceres cüce gezegeninden gelir.",
+"i":"Çakmakların kıvılcım çıkaran taşı seryum içeren bir alaşımdan yapılır."
 },
 {
 "z":59,
@@ -1469,8 +1527,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Güçlü mıknatıslarda ve cama sarı-yeşil renk vermede kullanılır.",
-"d":"1885'te Carl Auer von Welsbach buldu."
+"k":"Gümüşi, yumuşak bir lantanittir. Camı ve seramiği sarı-yeşil renge boyar; kaynak gözlüklerinin camlarında ve güçlü mıknatıslarda bulunur. Uçak motorlarında kullanılan magnezyum alaşımlarının dayanıklılığını artırır.",
+"d":"1885'te Avusturyalı Carl Auer von Welsbach, 'didim' denilen bir karışımın iki ayrı elementten oluştuğunu gösterdi. Bunlardan birine Yunanca 'prasios' (yeşil) ve 'didymos' (ikiz) sözcüklerinden 'praseodim' adını verdi.",
+"i":"Praseodim adı 'yeşil ikiz' anlamına gelir; çünkü tuzları yeşil renklidir."
 },
 {
 "z":60,
@@ -1496,8 +1555,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Çok güçlü mıknatıslar yapılır; rüzgâr türbinleri, kulaklıklar ve elektrikli araç motorlarında kullanılır.",
-"d":"1885'te Carl Auer von Welsbach buldu."
+"k":"Gümüşi parlak bir lantanittir. Neodim-demir-bor mıknatıslar bilinen en güçlü kalıcı mıknatıslardır; rüzgâr türbinleri, elektrikli araç motorları, kulaklıklar ve sabit disklerde kullanılır. Lazerlerde ve camı mor-pembe renge boyamada da kullanılır.",
+"d":"1885'te Carl Auer von Welsbach, didimi iki elemente ayırarak neodimi buldu. Adı Yunanca 'neos' (yeni) ve 'didymos' (ikiz) sözcüklerinden gelir.",
+"i":"Küçük bir neodim mıknatıs, kendi ağırlığının birkaç bin katı yükü kaldırabilir."
 },
 {
 "z":61,
@@ -1523,8 +1583,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Radyoaktiftir ve doğada çok az bulunur. Işıklı boyalarda ve nükleer pillerde kullanılmıştır.",
-"d":"1945'te ABD'de elde edildi; adı Yunan mitolojisindeki Prometheus'tan gelir."
+"k":"Lantanittir ve kararlı izotopu yoktur; tüm izotopları radyoaktiftir. Doğada neredeyse hiç bulunmaz. Eskiden karanlıkta parlayan boyalarda, bugün ise uzay araçları için nükleer pillerde kullanılması araştırılır.",
+"d":"1945'te ABD'de Oak Ridge laboratuvarında Marinsky, Glendenin ve Coryell, uranyumun bölünme ürünleri arasında bu elementi ayırdı. Adı, Yunan mitolojisinde insanlara ateşi getiren Prometheus'tan gelir.",
+"i":"Prometyum, yer kabuğunda çok az bulunan, doğal olarak neredeyse hiç rastlanmayan bir elementtir."
 },
 {
 "z":62,
@@ -1550,8 +1611,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Güçlü mıknatıslarda ve nükleer reaktör kontrol çubuklarında kullanılır.",
-"d":"1879'da Lecoq de Boisbaudran buldu."
+"k":"Gümüşi, orta sertlikte bir lantanittir. Samaryum-kobalt mıknatısları yüksek sıcaklıkta bile mıknatıslığını kaybetmez; uçak motorları ve kulaklıklarda kullanılır. Nükleer reaktörlerde nötron yutucu olarak ve bazı kanser ilaçlarında (Sm-153) kullanılır.",
+"d":"1879'da Fransız Paul-Émile Lecoq de Boisbaudran, samarskit mineralinde bu elementi buldu. Adı, mineralin adını aldığı Rus maden mühendisi Vasili Samarski-Bıhovets'ten gelir.",
+"i":"Samaryum, dolaylı olarak (mineral aracılığıyla) bir kişinin adını taşıyan ilk elementtir."
 },
 {
 "z":63,
@@ -1577,8 +1639,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Euro banknotlarında sahteciliğe karşı koruma için ve floresan lambalarda kırmızı ışık elde etmek için kullanılır.",
-"d":"1901'de Eugène-Anatole Demarçay buldu; adı Avrupa'dan gelir."
+"k":"Gümüşi beyaz, yumuşak ve en aktif lantanittir. Bileşikleri ultraviyole ışık altında kırmızı ışık verir; eski renkli televizyonlarda, floresan lambalarda ve euro banknotlarındaki sahte para karşıtı mürekkepte kullanılır. Nükleer reaktörlerde nötron tutucu olarak da yer alır.",
+"d":"1901'de Fransız Eugène-Anatole Demarçay bu elementi buldu. Adı, Avrupa kıtasından (Europe) gelir.",
+"i":"Euro banknotlarının üzerindeki floresan lifler, bu yüzden morötesi ışıkta parlar."
 },
 {
 "z":64,
@@ -1604,8 +1667,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"MR görüntülemede kontrast madde olarak kullanılır.",
-"d":"1880'de bulundu; adı kimyager Johan Gadolin'den gelir."
+"k":"Gümüşi beyaz bir lantanittir. Oda sıcaklığının biraz altında mıknatıslanır. Gadolinyum bileşikleri MR görüntülemede kontrast madde olarak kullanılır; kan damarlarını ve dokuları daha net gösterir. Nükleer reaktörlerde nötron soğurucu olarak da kullanılır.",
+"d":"1880'de İsviçreli Jean Charles Galissard de Marignac bu elementin varlığını gösterdi. Adı, lantanitlerin incelenmesine öncülük eden Finlandiyalı kimyager Johan Gadolin onuruna verildi.",
+"i":"Gadolinyum, bilinen elementler arasında nötron yakalama konusunda en etkililerden biridir."
 },
 {
 "z":65,
@@ -1631,8 +1695,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Yeşil renkli floresan lambalarda ve ekranlarda kullanılır.",
-"d":"1843'te Carl Mosander buldu; adı İsveç'teki Ytterby'den gelir."
+"k":"Gümüşi, yumuşak bir lantanittir. Bileşikleri ışık altında yeşil renkte parlar; bu yüzden ekranlarda, floresan lambalarda ve eski tüplü televizyonlarda yeşil fosfor olarak kullanılır. Güçlü mıknatıslarda ve bazı yakıt hücrelerinde de yer alır.",
+"d":"1843'te İsveçli Carl Gustaf Mosander, itriyum cevherinden terbiyumu ayırdı. Adı, cevherin çıkarıldığı İsveç'teki Ytterby köyünden gelir.",
+"i":"Ekranlardaki yeşil ışığın bir kısmı terbiyum bileşiklerinden gelir."
 },
 {
 "z":66,
@@ -1658,8 +1723,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Güçlü mıknatıslarda ve veri depolamada kullanılır.",
-"d":"1886'da Lecoq de Boisbaudran buldu; adı Yunanca 'ulaşılması zor' anlamına gelir."
+"k":"Gümüşi, yumuşak bir lantanittir. Neodim mıknatıslara katılarak onların yüksek sıcaklıkta da güçlü kalmasını sağlar; elektrikli araç motorları ve rüzgâr türbinlerinde kullanılır. Veri depolama cihazlarında ve nükleer reaktörlerde de yer alır.",
+"d":"1886'da Fransız Paul-Émile Lecoq de Boisbaudran, holmiyum cevherinden disprosyumu ayırmak için çok çaba harcadı. Adı Yunanca 'dysprositos' (ulaşılması zor) sözcüğünden gelir.",
+"i":"Disprosyum, ayrılması çok zor olduğu için adını 'ulaşılması güç' sözcüğünden alır."
 },
 {
 "z":67,
@@ -1685,8 +1751,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"En güçlü manyetik özelliğe sahip elementlerden biridir; lazerlerde ve nükleer kontrol çubuklarında kullanılır.",
-"d":"1878'de bulundu; adı Stockholm'ün Latince adı 'Holmia'dan gelir."
+"k":"Gümüşi, yumuşak bir lantanittir. Bilinen elementler arasında en güçlü manyetik özelliğe sahiptir. Cerrahide ve böbrek taşı tedavisinde kullanılan lazerlerde, ayrıca nükleer reaktörlerde kullanılır.",
+"d":"1878'de İsviçreli Marc Delafontaine ve Jacques-Louis Soret, 1879'da İsveçli Per Teodor Cleve holmiyumu buldu. Adı, Cleve'in doğduğu şehir olan Stockholm'ün Latince adı 'Holmia'dan gelir.",
+"i":"Holmiyum lazerleri böbrek taşlarını ince, kontrollü ışınlarla kırar."
 },
 {
 "z":68,
@@ -1712,8 +1779,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Fiber optik kablolarda sinyal yükselticisi olarak ve pembe cam renklendirmede kullanılır.",
-"d":"1843'te Carl Mosander buldu; adı Ytterby'den gelir."
+"k":"Gümüşi, yumuşak bir lantanittir. Pembe renkli tuzlar verir ve camlara pembe renk kazandırır. Erbiyum katkılı fiber optik kablolar, uzun mesafelerde internet sinyalini güçlendirmek için kullanılır. Bazı lazerlerde ve diş hekimliğinde de yer alır.",
+"d":"1843'te Carl Gustaf Mosander itriyum cevherinden erbiyumu ayırdı. Adı, İsveç'teki Ytterby köyünden gelir.",
+"i":"Denizaltı internet kablolarında sinyal erbiyum katkılı fiberlerle güçlendirilir."
 },
 {
 "z":69,
@@ -1739,8 +1807,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Taşınabilir X-ışını cihazlarında ve lazerlerde kullanılır; en az bulunan lantanitlerdendir.",
-"d":"1879'da Per Teodor Cleve buldu; adı İskandinavya'nın eski adı 'Thule'den gelir."
+"k":"Gümüşi, yumuşak ve en az bulunan lantanitlerdendir. Taşınabilir X-ışını cihazlarında (Tm-170 izotopu) ve bazı lazerlerde kullanılır. Pahalı olduğu için kullanımı sınırlıdır.",
+"d":"1879'da İsveçli Per Teodor Cleve, erbiyum cevherinden tulyumu ayırdı. Adı, İskandinavya'nın eski adı 'Thule'den gelir.",
+"i":"Tulyum, kararlı lantanitler arasında dünyada en az bulunanlardandır."
 },
 {
 "z":70,
@@ -1766,8 +1835,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Çok hassas atom saatlerinde ve lazerlerde kullanılır.",
-"d":"1878'de Jean Charles de Marignac buldu; adı Ytterby'den gelir."
+"k":"Gümüşi, yumuşak bir lantanittir. En doğru atom saatlerinden bazıları iterbiyum atomlarıyla çalışır. Paslanmaz çeliğin dayanıklılığını artırmada, kızılötesi lazerlerde ve baskı altında direnci ölçen sensörlerde kullanılır.",
+"d":"1878'de İsviçreli Jean Charles Galissard de Marignac, erbiyum cevherinde iterbiyumu buldu. Adı, İsveç'teki Ytterby köyünden gelir.",
+"i":"İterbiyumlu optik saatler, evrenin yaşı boyunca (yaklaşık 14 milyar yıl) bir saniye bile şaşmayacak kadar hassastır."
 },
 {
 "z":71,
@@ -1793,8 +1863,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"PET taramalarında ve petrol rafinelerinde katalizör olarak kullanılır.",
-"d":"1907'de bulundu; adı Paris'in Latince adı 'Lutetia'dan gelir."
+"k":"Lantanitlerin son ve en yoğun, en sert üyesidir. Gümüşi beyaz bir metaldir. Lutesyum bileşikleri, tıpta PET tarayıcılarının dedektörlerinde ve bazı kanser tedavilerinde (Lu-177) kullanılır. Petrol rafinerilerinde katalizör olarak da yer alır.",
+"d":"1907'de Fransız Georges Urbain, Avusturyalı Carl Auer von Welsbach ve Amerikalı Charles James birbirinden bağımsız olarak lutesyumu buldu. Adı, Paris'in Latince adı 'Lutetia'dan gelir.",
+"i":"Lutesyum, doğada bulunan lantanitlerin ayrılarak keşfedilen sonuncusudur."
 },
 {
 "z":72,
@@ -1820,8 +1891,9 @@ const ELEMENTS = [
 10,
 2
 ],
-"k":"Nükleer reaktör kontrol çubuklarında ve bilgisayar işlemcilerinde kullanılır.",
-"d":"1923'te Coster ve Hevesy buldu; adı Kopenhag'ın Latince adı 'Hafnia'dan gelir."
+"k":"Gümüşi, parlak, sert ve korozyona dirençli bir geçiş metalidir. Nötronları çok iyi yuttuğu için nükleer reaktörlerde kontrol çubuğu olarak kullanılır. Hafniyum oksit, modern bilgisayar işlemcilerinde yalıtkan katman olarak kullanılır. Roket motoru nozullarında ve plazma kaynak uçlarında da yer alır.",
+"d":"1923'te Hollandalı Dirk Coster ve Macar George de Hevesy, Danimarka'nın Kopenhag kentinde, zirkonyum cevherinde bu elementi buldu. Adı, Kopenhag'ın Latince adı 'Hafnia'dan gelir.",
+"i":"Hafniyum, atom numarası 72 olan elementin zirkonyuma çok benzemesi nedeniyle uzun süre ayırt edilememiştir."
 },
 {
 "z":73,
@@ -1847,8 +1919,9 @@ const ELEMENTS = [
 11,
 2
 ],
-"k":"Telefon ve bilgisayarlardaki kondansatörlerde ve cerrahi implantlarda kullanılır.",
-"d":"1802'de Anders Ekeberg buldu; adı Yunan mitolojisindeki Tantalos'tan gelir."
+"k":"Mavimsi gri, sert ve korozyona çok dirençli bir geçiş metalidir. Telefon, bilgisayar ve tıbbi cihazlardaki küçük kapasitörlerde kullanılır. Vücut sıvılarıyla tepkime vermediği için cerrahi implantlarda ve kemik vidalarında da yer alır.",
+"d":"1802'de İsveçli Anders Ekeberg tantalı buldu. Adı, Yunan mitolojisinde suyun içinde durduğu hâlde içemeyen Tantalos'tan gelir; çünkü tantal asitlerde çözünmez, yani 'ulaşılamaz'.",
+"i":"Cep telefonlarındaki tantal kapasitörler için kullanılan maden, çatışma bölgelerinde madencilik sorunlarıyla anılır."
 },
 {
 "z":74,
@@ -1874,8 +1947,9 @@ const ELEMENTS = [
 12,
 2
 ],
-"k":"Metaller arasında erime noktası en yüksek olandır. Akkor ampul telinde ve kesici aletlerde kullanılır.",
-"d":"1783'te Elhuyar kardeşler ayrıştırdı; sembolü 'wolfram' adından gelir."
+"k":"Gümüşi gri, çok sert ve tüm metaller arasında en yüksek erime noktasına (yaklaşık 3422 °C) sahiptir. Bu yüzden akkor lamba telinde, kaynak elektrotlarında ve roket motorlarında kullanılır. Tungsten karbür çok sert olup delme ve kesme uçlarında kullanılır. Sembolü W, 'wolfram' adından gelir.",
+"d":"1783'te İspanyol Elhuyar kardeşler (Juan José ve Fausto) volframit mineralinden tungsteni ayırdı. İsveççe 'tung sten' (ağır taş) adı, ilk keşfedilen mineral olan şeelitten gelir.",
+"i":"Akkor ampullerdeki ince tel tungstendir; telin erimeden akkor halde parlamasının nedeni çok yüksek erime noktasıdır."
 },
 {
 "z":75,
@@ -1901,8 +1975,9 @@ const ELEMENTS = [
 13,
 2
 ],
-"k":"Jet motorlarında kullanılan ısıya dayanıklı alaşımlarda yer alır.",
-"d":"1925'te bulundu; adı Ren Nehri'nden gelir. Keşfedilen son kararlı elementlerdendir."
+"k":"Gümüşi beyaz, çok yoğun ve erime noktası çok yüksek bir geçiş metalidir. Jet motorlarının sıcağa dayanıklı süper alaşımlarında ve petrol sanayisindeki platin-renyum katalizörlerinde kullanılır. Dünyada çok az bulunan elementlerden biridir.",
+"d":"1925'te Alman Walter Noddack, Ida Tacke ve Otto Berg, platin cevherlerinde renyumu buldu. Adı, Almanya'daki Ren (Rhein) nehrinin Latince adı 'Rhenus'tan gelir.",
+"i":"Renyum, doğada bulunan kararlı elementlerin keşfedilen sonuncusudur."
 },
 {
 "z":76,
@@ -1928,8 +2003,9 @@ const ELEMENTS = [
 14,
 2
 ],
-"k":"Bilinen en yoğun elementlerden biridir. Kalem uçlarında ve sert alaşımlarda kullanılır.",
-"d":"1803'te Smithson Tennant buldu; adı Yunanca 'koku' anlamına gelir."
+"k":"Mavimsi gümüşi, çok sert ve doğada bilinen en yoğun elementtir (yaklaşık 22,6 g/cm³). Kalem uçları, elektrik kontakları ve pusula iğnelerinde kullanılır. Osmiyum tetroksit (OsO₄) zehirli ve keskin kokuludur.",
+"d":"1803'te İngiliz Smithson Tennant, platin cevherinin asitte çözünmeyen kalıntısında osmiyumu ve iridyumu buldu. Adı, Yunanca 'osme' (koku) sözcüğünden gelir.",
+"i":"Bir litre osmiyum yaklaşık 22,6 kilogram gelir; aynı hacimdeki demirin üç katı ağırlığındadır."
 },
 {
 "z":77,
@@ -1955,8 +2031,9 @@ const ELEMENTS = [
 15,
 2
 ],
-"k":"Çok sert ve korozyona dirençlidir. Bujilerde ve özel alaşımlarda kullanılır.",
-"d":"1803'te Smithson Tennant buldu; adı Yunanca 'gökkuşağı' anlamına gelir."
+"k":"Gümüşi beyaz, çok sert ve kırılgan bir geçiş metalidir; bilinen en korozyona dirençli metallerden biridir. Bujilerde, dayanıklı kalem uçlarında ve elektrotlarda kullanılır. Eskiden standart metre ve kilogram, platin-iridyum alaşımından yapılırdı.",
+"d":"1803'te Smithson Tennant iridyumu buldu. Adı, tuzlarının çok renkli olması nedeniyle Yunan mitolojisindeki gökkuşağı tanrıçası Iris'ten gelir.",
+"i":"Dinozorların yok olduğu dönemin kaya katmanında iridyum bolluğu bulunur; bu, Dünya'ya çarpan bir göktaşının kanıtı sayılır."
 },
 {
 "z":78,
@@ -1982,8 +2059,9 @@ const ELEMENTS = [
 17,
 1
 ],
-"k":"Değerli, paslanmayan bir metaldir. Katalitik konvertörlerde, takıda ve laboratuvar eşyalarında kullanılır.",
-"d":"Güney Amerika yerlilerince eskiden beri kullanılırdı; adı İspanyolca 'küçük gümüş' anlamına gelir."
+"k":"Gümüşi beyaz, ağır, yumuşak ve çok kararlı bir geçiş metalidir. Soy metaldir; havada ve çoğu asitte bozulmaz, yalnızca kral suyunda çözünür. Katalitik konvertörlerde, kuyumculukta, laboratuvar kaplarında ve kanser ilacı (sisplatin) yapımında kullanılır.",
+"d":"Platin, Güney Amerika yerlileri tarafından çok eskiden işlenmişti. Avrupa'ya 1735'te İspanyol Antonio de Ulloa tarafından tanıtıldı. Adı, İspanyolca 'platina' (küçük gümüş) sözcüğünden gelir.",
+"i":"Platin, altından daha nadir bulunan bir metaldir."
 },
 {
 "z":79,
@@ -2009,8 +2087,9 @@ const ELEMENTS = [
 18,
 1
 ],
-"k":"Paslanmayan, parlak sarı bir metaldir. Takı, para ve elektronik devrelerde kullanılır; çok işlenebilir.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'aurum'dan gelir."
+"k":"Parlak sarı renkli, çok yumuşak ve paslanmayan bir geçiş metalidir. Soy metaldir; asitlerden etkilenmez, yalnızca kral suyunda çözünür. Isıyı ve elektriği çok iyi iletir. Takı, elektronik devre kontakları, diş dolgusu ve merkez bankası rezervlerinde kullanılır. Bir gram altın, yaklaşık bir metrekarelik ince bir yaprak hâline getirilebilir.",
+"d":"Altın tarih öncesinden beri bilinir ve değerli sayılır. Sembolü Au, Latince 'aurum' (parlayan şafak) adından gelir. Mısır, Anadolu (Lidya) ve diğer eski uygarlıklarda altından para basıldı.",
+"i":"Anadolu'daki Lidya Krallığı, tarihte altın ve gümüşten ilk paraları bastığı kabul edilen devletlerden biridir."
 },
 {
 "z":80,
@@ -2036,8 +2115,9 @@ const ELEMENTS = [
 18,
 2
 ],
-"k":"Oda sıcaklığında sıvı olan tek metaldir. Eskiden termometre ve barometrelerde kullanılırdı; zehirlidir.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'hydrargyrum'dan gelir."
+"k":"Oda sıcaklığında sıvı olan tek metaldir (gümüşi, parlak). Yarı soy metaldir. Buharı ve bileşikleri çok zehirlidir. Eski termometre ve barometrelerde, floresan lambalarda ve bazı anahtarlarda kullanılırdı; zehirli olduğu için artık kullanımı azaltılmıştır. Altın ve gümüşle amalgam yapar (diş dolgusu).",
+"d":"Cıva eski çağlardan beri bilinir. Sembolü Hg, Latince 'hydrargyrum' (sıvı gümüş) adından gelir. İngilizce adı Merkür (Mercury) gezegeninden gelir.",
+"i":"Eski termometreler kırıldığında cıva zehirli olduğundan dikkatle toplanmalıdır."
 },
 {
 "z":81,
@@ -2063,8 +2143,9 @@ const ELEMENTS = [
 18,
 3
 ],
-"k":"Çok zehirlidir. Bazı özel optik camlarda ve elektronik sensörlerde kullanılır.",
-"d":"1861'de William Crookes buldu; adı Yunanca 'yeşil dal' anlamına gelir."
+"k":"Mavimsi gri, yumuşak ve çok zehirli bir ağır metaldir. Eskiden fare zehiri olarak kullanılırdı. Bugün özel optik camlarda, elektronik sensörlerde ve tıbbi görüntülemede (talyum-201 ile kalp taraması) kullanılır. Tatsız ve kokusuzdur; bu yüzden tarihte cinayetlerde kullanılmıştır.",
+"d":"1861'de İngiliz William Crookes ve Fransız Claude-Auguste Lamy birbirinden bağımsız olarak bu elementi buldu. Crookes, spektrumda parlak yeşil bir çizgi gördü. Adı Yunanca 'thallos' (yeşil filiz) sözcüğünden gelir.",
+"i":"Talyum, ismini yeşil bir bitki filizinden alan elementtir."
 },
 {
 "z":82,
@@ -2090,8 +2171,9 @@ const ELEMENTS = [
 18,
 4
 ],
-"k":"Yoğun ve yumuşak bir metaldir. Akülerde ve radyasyondan korunmada kullanılır; zehirli olduğu için boya ve borulardan çıkarılmıştır.",
-"d":"Eski çağlardan beri bilinir; sembolü Latince 'plumbum'dan gelir."
+"k":"Mavimsi gri, çok yoğun, yumuşak ve ağır bir metaldir. Amfoter metaldir. Araç akülerinde, radyasyon kalkanlarında (röntgen odaları) ve eski boru, boya ve benzinde kullanılırdı. Zehirli olduğu için kullanımı azaltılmıştır. Vücutta birikir ve sinir sistemine zarar verir.",
+"d":"Kurşun eski çağlardan beri bilinir. Sembolü Pb, Latince 'plumbum' adından gelir; İngilizce 'plumber' (tesisatçı) sözcüğü de buradan türemiştir, çünkü eski Roma'da borular kurşundan yapılırdı.",
+"i":"Kurşun kalemin adı yanıltıcıdır; ucunda kurşun değil, grafit bulunur."
 },
 {
 "z":83,
@@ -2117,8 +2199,9 @@ const ELEMENTS = [
 18,
 5
 ],
-"k":"Zehirsiz bir ağır metaldir. Mide ilaçlarında ve düşük erime noktalı alaşımlarda kullanılır.",
-"d":"Eski çağlardan beri bilinir; 1753'te Claude Geoffroy kurşundan ayırt etti."
+"k":"Gümüşi pembemsi, kırılgan ve ağır bir metaldir. Ağır metaller arasında zehirliliği en düşük olandır. Midede kullanılan bazı ilaçlarda (bizmut subsalisilat), kurşunsuz lehim ve kozmetikte kullanılır. Soğuyan erimiş bizmut, renkli yüzeyli basamaklı kristaller oluşturur.",
+"d":"Bizmut eski çağlardan beri bilinir; uzun süre kurşun ve kalayla karıştırıldı. 1753'te Claude François Geoffroy bunun ayrı bir element olduğunu gösterdi. Adı Almanca 'Wismut'tan gelir.",
+"i":"Bizmut, eskiden kararlı sanılan son element olarak bilinirdi; bugün yarı ömrü evrenin yaşından milyarlarca kat uzun, çok hafif radyoaktif olduğu anlaşıldı."
 },
 {
 "z":84,
@@ -2144,8 +2227,9 @@ const ELEMENTS = [
 18,
 6
 ],
-"k":"Çok radyoaktiftir. Antistatik fırçalarda kullanılmıştır.",
-"d":"1898'de Marie ve Pierre Curie buldu; adı Marie Curie'nin vatanı Polonya'dan gelir."
+"k":"Gümüşi, radyoaktif ve çok zehirli bir elementtir. Alfa ışıması yapar ve ısı üretir. Fabrikalarda statik elektriği gidermek için ve uzay araçları için ısı kaynağı olarak kullanılmıştır. Çok az miktarda bulunur.",
+"d":"1898'de Marie ve Pierre Curie, uranyum cevheri pehblenddeki beklenmedik radyoaktiviteyi inceleyerek polonyumu buldu. Marie Curie, adını doğduğu ülke Polonya'dan verdi.",
+"i":"Polonyum, Marie Curie'nin vatanına verdiği isimle, tablodaki bir ülke adından adlandırılan ilk elementtir."
 },
 {
 "z":85,
@@ -2171,8 +2255,9 @@ const ELEMENTS = [
 18,
 7
 ],
-"k":"Doğada en az bulunan elementtir; radyoaktiftir. Kanser tedavisi üzerine araştırılmaktadır.",
-"d":"1940'ta yapay olarak elde edildi; adı Yunanca 'kararsız' anlamına gelir."
+"k":"Radyoaktif bir halojendir; kararlı izotopu yoktur. Yer kabuğunda herhangi bir anda yalnızca birkaç on gram kadar bulunduğu tahmin edilir; bu yüzden en nadir doğal elementtir. Bazı kanser tedavilerinde kullanılması araştırılır. Çok kararsız olduğu için kimyasal özellikleri tam olarak incelenememiştir.",
+"d":"1940'ta Dale Corson, Kenneth MacKenzie ve Emilio Segrè, Kaliforniya Üniversitesi'nde bizmutu alfa parçacıklarıyla bombardıman ederek astatı elde etti. Adı Yunanca 'astatos' (kararsız) sözcüğünden gelir.",
+"i":"Astatın en kararlı izotopunun yarı ömrü yalnızca yaklaşık 8 saattir."
 },
 {
 "z":86,
@@ -2198,8 +2283,9 @@ const ELEMENTS = [
 18,
 8
 ],
-"k":"Radyoaktif bir soy gazdır. Topraktan ve kayalardan sızarak kapalı mekânlarda birikebilir.",
-"d":"1900'de Friedrich Dorn buldu."
+"k":"Renksiz, kokusuz ve radyoaktif bir soy gazdır. Doğada uranyum ve toryumun bozunmasıyla oluşur ve topraktan sızar. Kapalı ve havasız mekânlarda (bodrum) birikirse akciğer kanseri riskini artırır; bu yüzden havalandırma önemlidir. Bazı kaplıcalarda ölçülür.",
+"d":"1900'de Alman Friedrich Ernst Dorn, radyumdan çıkan radyoaktif bir gaz olduğunu fark etti. Adı, 'radyum'dan türemiştir.",
+"i":"Radon, sigaradan sonra akciğer kanserinin en önemli nedenlerinden biri olarak gösterilir."
 },
 {
 "z":87,
@@ -2226,8 +2312,9 @@ const ELEMENTS = [
 8,
 1
 ],
-"k":"En kararsız doğal elementlerden biridir; çok kısa sürede bozunur, pratik bir kullanımı yoktur.",
-"d":"1939'da Marguerite Perey buldu; adı Fransa'dan gelir."
+"k":"Çok kararsız ve radyoaktif bir alkali metaldir. En kararlı izotopunun yarı ömrü yalnızca yaklaşık 22 dakikadır. Yer kabuğunda herhangi bir anda yalnızca birkaç on gram kadar bulunduğu tahmin edilir. Kullanım alanı yoktur; yalnızca bilimsel araştırmalarda incelenir.",
+"d":"1939'da Fransız Marguerite Perey, Paris'teki Curie Enstitüsü'nde aktinyumun bozunmasında bu elementi buldu. Adını ülkesi Fransa'dan verdi.",
+"i":"Fransiyum, doğada bulunan elementlerden en son keşfedilenlerdendir."
 },
 {
 "z":88,
@@ -2254,8 +2341,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Radyoaktiftir; eskiden ışıklı saat boyalarında kullanıldı.",
-"d":"1898'de Marie ve Pierre Curie buldu; adı Latince 'ışın' anlamına gelir."
+"k":"Gümüşi beyaz, radyoaktif ve toprak alkali bir metaldir. Karanlıkta hafif mavi ışık verir. Eskiden saatlerin ve ölçü aletlerinin kadranlarına parlak boya yapmak için kullanıldı; bu çalışanlara büyük zarar verdi. Bugün çok sınırlı biçimde tıpta ve araştırmada kullanılır.",
+"d":"1898'de Marie ve Pierre Curie, uranyum cevheri pehblendden radyumu ayırdı. Adı Latince 'radius' (ışın) sözcüğünden gelir.",
+"i":"Marie Curie, polonyum ve radyum keşiflerinin yanında iki farklı alanda (Fizik ve Kimya) Nobel Ödülü kazanan ilk kişidir."
 },
 {
 "z":89,
@@ -2282,8 +2370,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Radyoaktif bir elementtir; kanser tedavisi araştırmalarında kullanılır.",
-"d":"1899'da André-Louis Debierne buldu; adı Yunanca 'ışın' anlamına gelir."
+"k":"Gümüşi beyaz, radyoaktif bir aktinittir. Karanlıkta mavi ışık verir. Çok az bulunur. Ac-225 izotopunun kanser hücrelerini hedef alan tedavilerde kullanılması araştırılmaktadır.",
+"d":"1899'da Fransız André-Louis Debierne, uranyum cevherinin kalıntılarında aktinyumu buldu. Adı Yunanca 'aktis' (ışın) sözcüğünden gelir.",
+"i":"Aktinyum, kendi adını verdiği aktinit serisinin ilk elementidir."
 },
 {
 "z":90,
@@ -2310,8 +2399,9 @@ const ELEMENTS = [
 10,
 2
 ],
-"k":"Radyoaktiftir; gelecekte nükleer yakıt olarak kullanılabileceği düşünülür. Eskiden gaz lambası fitillerinde kullanıldı.",
-"d":"1828'de Berzelius buldu; adı İskandinav tanrısı Thor'dan gelir."
+"k":"Gümüşi beyaz, radyoaktif ancak çok uzun ömürlü (yarı ömrü yaklaşık 14 milyar yıl) bir aktinittir. Yer kabuğunda uranyumdan daha bol bulunur. Eskiden gaz lambası fitillerinde kullanıldı. Gelecekte nükleer yakıt olarak kullanılması araştırılmaktadır.",
+"d":"1828'de İsveçli Jöns Jacob Berzelius toryumu bir mineralde buldu. Adını İskandinav mitolojisindeki gök gürültüsü tanrısı Thor'dan verdi.",
+"i":"Toryum, Dünya'nın iç ısısının önemli bir kaynağıdır."
 },
 {
 "z":91,
@@ -2338,8 +2428,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Çok nadir ve radyoaktif bir elementtir; bilimsel araştırmalarda kullanılır.",
-"d":"1913'te bulundu; adı 'aktinyumun öncüsü' anlamına gelir."
+"k":"Gümüşi parlak, radyoaktif ve çok nadir bir aktinittir. Pratik bir kullanımı yoktur; yalnızca bilimsel araştırmalarda incelenir. Uranyum cevherlerinde çok az miktarda bulunur.",
+"d":"1913'te Kazimierz Fajans ve Oswald Göhring kısa ömürlü bir izotopunu buldu; 1917-18'de Otto Hahn ve Lise Meitner ile Frederick Soddy ve John Cranston uzun ömürlü izotopunu buldu. Adı, 'aktinyumun öncüsü' anlamına gelir; çünkü bozunarak aktinyuma dönüşür.",
+"i":"Protaktinyum, yer kabuğunda en az bulunan doğal elementlerden biridir."
 },
 {
 "z":92,
@@ -2366,8 +2457,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Nükleer santrallerde yakıt olarak kullanılır. Doğada bulunan en ağır elementtir.",
-"d":"1789'da Martin Klaproth buldu; adı Uranüs gezegeninden gelir."
+"k":"Gümüşi beyaz, çok yoğun ve radyoaktif bir aktinittir. Doğal uranyumun küçük bir bölümü uranyum-235 izotopudur ve bölünebilir; nükleer santrallerde enerji üretiminde yakıt olarak kullanılır. Nükleer silahlarda da kullanıldığı için çok sıkı denetlenir. Eskiden camı yeşil-sarı renge boyamada da kullanılırdı.",
+"d":"1789'da Alman Martin Heinrich Klaproth uranyumu bir mineralde buldu. Adını, birkaç yıl önce keşfedilen Uranüs gezegeninden verdi. 1896'da Henri Becquerel, uranyum tuzlarının karanlıkta fotoğraf plakasını karartmasıyla radyoaktiviteyi keşfetti.",
+"i":"Parmak boyunda küçük bir nükleer yakıt peleti, yaklaşık bir ton kömürün verdiği enerjiyi üretebilir."
 },
 {
 "z":93,
@@ -2394,8 +2486,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Uranyumdan daha ağır ilk yapay element olarak üretildi; nükleer reaktörlerde yan ürün olarak oluşur.",
-"d":"1940'ta McMillan ve Abelson elde etti; adı Neptün gezegeninden gelir."
+"k":"Gümüşi, radyoaktif bir aktinittir. Uranyumdan sonra gelen ilk yapay elementtir (uranyum ötesi, transuranyum). Doğada çok az bulunur. Nükleer reaktörlerde yan ürün olarak oluşur; uzay aracı pilleri için kullanılan plütonyum-238 üretiminde ara ürün olarak yer alır.",
+"d":"1940'ta Edwin McMillan ve Philip Abelson, Kaliforniya Üniversitesi'nde (Berkeley) uranyumu nötronlarla bombardıman ederek neptünyumu elde etti. Adını, Uranüs'ten sonra gelen Neptün gezegeninden verdiler.",
+"i":"Neptünyum, tabloda uranyumun yanındaki elementtir, tıpkı Neptün'ün Uranüs'ün yanındaki gezegen olması gibi."
 },
 {
 "z":94,
@@ -2422,8 +2515,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Nükleer silahlarda ve uzay araçlarındaki nükleer pillerde kullanılır.",
-"d":"1940'ta Glenn Seaborg ve arkadaşları elde etti; adı Plüton'dan gelir."
+"k":"Gümüşi, ağır, radyoaktif ve yapay olarak elde edilen bir aktinittir. Plütonyum-239 nükleer silahlarda ve bazı reaktörlerde yakıt olarak kullanılır. Plütonyum-238 yavaş bozunurken ısı verir ve bu ısı, uzay araçlarının (Voyager, Mars gezgini) elektrik üreten pillerinde kullanılır.",
+"d":"1940-41'de Glenn Seaborg ve ekibi, Berkeley'de uranyumu döteryum çekirdekleriyle bombardıman ederek plütonyumu elde etti. Adı, Neptün'den sonra gelen cüce gezegen Plüton'dan gelir.",
+"i":"Voyager sondaları, plütonyum pilleri sayesinde Güneş'ten milyarlarca kilometre uzakta hâlâ çalışır."
 },
 {
 "z":95,
@@ -2450,8 +2544,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Duman dedektörlerinde çok küçük miktarlarda kullanılır.",
-"d":"1944'te Seaborg ve arkadaşları elde etti; adı Amerika kıtasından gelir."
+"k":"Gümüşi beyaz, yapay ve radyoaktif bir aktinittir. Evlerdeki iyonlaşmalı duman dedektörlerinde çok az miktarda amerikyum-241 kullanılır; yaydığı alfa ışınları havayı iyonlaştırır ve duman girdiğinde alarm çalar.",
+"d":"1944-45'te Glenn Seaborg ve ekibi Chicago'da plütonyumu nötronlarla bombardıman ederek amerikyumu elde etti. Adı, Amerika kıtasından gelir (üstündeki europyum Avrupa'dan adını almıştı).",
+"i":"Duman dedektörünün içindeki amerikyum miktarı bir gramın binde birinden bile azdır."
 },
 {
 "z":96,
@@ -2478,8 +2573,9 @@ const ELEMENTS = [
 9,
 2
 ],
-"k":"Uzay araçlarında güç kaynağı olarak araştırılmıştır.",
-"d":"1944'te elde edildi; adı Marie ve Pierre Curie onuruna verildi."
+"k":"Gümüşi, yapay ve radyoaktif bir aktinittir. Mars gezginlerindeki taşınabilir X-ışını spektrometrelerinde (kaya ve toprak analizi) kullanılmıştır.",
+"d":"1944'te Glenn Seaborg, Ralph James ve Albert Ghiorso, plütonyumu alfa parçacıklarıyla bombardıman ederek küriyumu elde etti. Adını, radyoaktivite üzerine çalışan Marie ve Pierre Curie'den verdiler.",
+"i":"Küriyum, Marie Curie'nin onuruna adlandırılmıştır."
 },
 {
 "z":97,
@@ -2506,8 +2602,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Daha ağır elementler üretmek için araştırmalarda kullanılır.",
-"d":"1949'da Berkeley'de (ABD) elde edildi; adı bu şehirden gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Çok az miktarlarda, nükleer reaktörlerde üretilir. Asıl önemi, daha ağır elementlerin (tenesin gibi) elde edilmesinde hedef madde olarak kullanılmasıdır.",
+"d":"1949'da Berkeley'deki Kaliforniya Üniversitesi'nde Seaborg, Thompson ve Ghiorso, amerikyumu helyum çekirdekleriyle bombardıman ederek berkelyumu elde etti. Adını bu şehirden verdiler.",
+"i":"Berkelyum 117. elementin (tenesin) elde edilmesinde kullanıldı."
 },
 {
 "z":98,
@@ -2534,8 +2631,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Nötron kaynağı olarak metal aramada ve nükleer reaktörleri başlatmada kullanılır.",
-"d":"1950'de Berkeley'de elde edildi; adı Kaliforniya'dan gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Kaliforniyum-252 izotopu güçlü bir nötron kaynağıdır; nükleer reaktörleri başlatmada, madenlerde altın ve petrol aramada, havaalanlarında bagaj taramasında ve kanser tedavisinde kullanılır.",
+"d":"1950'de Berkeley'de küriyumun helyum çekirdekleriyle bombardımanıyla elde edildi. Adını, Kaliforniya eyaletinden ve üniversitesinden verdiler.",
+"i":"Kaliforniyum, üretilen en pahalı elementlerden biridir; bir gramı milyonlarca dolara mal olur."
 },
 {
 "z":99,
@@ -2562,8 +2660,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Sadece araştırma laboratuvarlarında çok az miktarda üretilir.",
-"d":"1952'de hidrojen bombası denemesi artıklarında bulundu; adı Albert Einstein'dan gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Yalnızca çok küçük miktarlarda üretilmiştir; kullanım alanı yoktur, bilimsel araştırmalarda incelenir. Gümüşi renkli olduğu ve metalik özellik gösterdiği düşünülür.",
+"d":"1952'de ilk hidrojen bombası denemesinin (Ivy Mike) radyoaktif atıklarında Albert Ghiorso ve ekibi tarafından keşfedildi. Adını, Albert Einstein'dan aldı.",
+"i":"Einsteinyum, ilk hidrojen bombası denemesinin kalıntılarında bulundu; ama bu keşif yıllarca gizli tutuldu."
 },
 {
 "z":100,
@@ -2590,8 +2689,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Sadece atom altı araştırmalarda kullanılır; çok az miktarda üretilir.",
-"d":"1952'de bulundu; adı Enrico Fermi'den gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Yalnızca çok az miktarda elde edilir ve yalnızca temel bilimsel araştırmalarda incelenir.",
+"d":"1952-53'te ilk hidrojen bombası denemesinin atıklarında Albert Ghiorso ve ekibi tarafından bulundu. Adını, ilk nükleer reaktörü kuran fizikçi Enrico Fermi'den aldı.",
+"i":"Fermiyum doğada bulunmaz; yalnızca nükleer patlamalarda, reaktörlerde ve laboratuvarlarda oluşur."
 },
 {
 "z":101,
@@ -2618,8 +2718,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Sadece birkaç atom halinde üretilir; bilimsel araştırmalarda kullanılır.",
-"d":"1955'te elde edildi; adı periyodik tablonun mimarı Dmitri Mendeleyev'den gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Her seferinde yalnızca birkaç atom elde edilebildiği için araştırmalarda kullanılır, pratik uygulaması yoktur.",
+"d":"1955'te Berkeley'de Albert Ghiorso, Glenn Seaborg ve arkadaşları, einsteinyum hedefini alfa parçacıklarıyla bombardıman ederek mendelevyumu elde etti. Adı, periyodik tabloyu geliştiren Dmitri Mendeleyev onuruna verildi.",
+"i":"Mendelevyum, ilk keşfedildiğinde bir seferde yalnızca bir atom olarak elde edilebilmişti."
 },
 {
 "z":102,
@@ -2646,8 +2747,9 @@ const ELEMENTS = [
 8,
 2
 ],
-"k":"Sadece birkaç atom halinde üretilir; bilimsel araştırmalarda kullanılır.",
-"d":"1950'lerde elde edildi; adı Alfred Nobel'den gelir."
+"k":"Yapay ve radyoaktif bir aktinittir. Yalnızca çok az sayıda atomu laboratuvarda üretilmiştir. Kimyasal özellikleri, çoğu aktinitin aksine +2 değerliğin kararlı olduğunu gösterir.",
+"d":"1950'lerde İsveç, ABD ve Sovyetler Birliği'ndeki laboratuvarlar elementin keşfi konusunda yarıştı; keşif uzun süre tartışmalı kaldı. Adı, dinamitin mucidi ve Nobel Ödülü'nün kurucusu Alfred Nobel'den gelir.",
+"i":"Nobelyumun keşfi, birçok laboratuvar arasında uzun bir tartışmaya yol açtı."
 },
 {
 "z":103,
@@ -2674,8 +2776,9 @@ const ELEMENTS = [
 8,
 3
 ],
-"k":"Sadece birkaç atom halinde üretilir; bilimsel araştırmalarda kullanılır.",
-"d":"1961'de Berkeley'de elde edildi; adı Ernest Lawrence'tan gelir."
+"k":"Yapay ve radyoaktif bir aktinittir; aktinit serisinin son elementidir. Çok az atomu üretilmiştir; kullanım alanı yoktur.",
+"d":"1961'de Berkeley'de Albert Ghiorso ve ekibi, kaliforniyumu bor çekirdekleriyle bombardıman ederek lavrensiyumu elde etti. Adı, siklotronun mucidi Ernest Lawrence'dan gelir.",
+"i":"Lavrensiyum, 15 aktinit elementinin sonuncusudur."
 },
 {
 "z":104,
@@ -2702,8 +2805,9 @@ const ELEMENTS = [
 10,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Ernest Rutherford'dan gelir."
+"k":"Yapay ve radyoaktif bir geçiş metalidir; en kararlı izotopunun yarı ömrü yaklaşık bir saat kadardır. Tabloda hafniyumun altında yer alır ve kimyasal özelliklerinin buna benzer olması beklenir. Yalnızca laboratuvarlarda birkaç atom olarak üretilir ve araştırılır.",
+"d":"1960'larda Rusya'daki Dubna'da ve ABD'de Berkeley'de iki grup birbirinden bağımsız olarak elementi elde etti. Adı, atom çekirdeğini bulan Ernest Rutherford'dan gelir.",
+"i":"Rutherfordyum, aktinitlerden sonra gelen (uranyum ötesi ağır) ilk elementtir."
 },
 {
 "z":105,
@@ -2730,8 +2834,9 @@ const ELEMENTS = [
 11,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Rusya'daki Dubna kentinden gelir."
+"k":"Yapay ve radyoaktif bir geçiş metalidir. Çok kısa ömürlüdür; en kararlı izotopunun yarı ömrü yaklaşık bir gündür. Tabloda tantalın altında yer alır ve ona benzer özellikler göstermesi beklenir. Yalnızca araştırmalarda kullanılır.",
+"d":"1968'de Rusya'daki Dubna'da, 1970'te Berkeley'de elde edildi. Adı, Rusya'daki Dubna kentinden gelir.",
+"i":"Dubniyum, bir Rus şehrinin adını taşıyan elementtir; bu şehir, element keşfeden en önemli laboratuvarlardan birine ev sahipliği yapar."
 },
 {
 "z":106,
@@ -2758,8 +2863,9 @@ const ELEMENTS = [
 12,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Glenn Seaborg'dan gelir; bir element adı yaşayan bir bilim insanına ilk kez verilmiştir."
+"k":"Yapay ve radyoaktif bir geçiş metalidir. Atomları saniyeler içinde bozunur. Tabloda tungstenin altındadır ve ona benzer olması beklenir. Yalnızca birkaç atom olarak üretilmiş, kimyası kısa süreli deneylerle incelenmiştir.",
+"d":"1974'te Berkeley'de Albert Ghiorso ve ekibi elementi elde etti. Adı, plütonyum, amerikyum ve diğer yeni elementlerin keşfinde başrolde olan Glenn Seaborg'dan gelir.",
+"i":"Seaborgiyum, adı henüz hayattayken bir bilim insanına verilen ilk elementlerden biridir."
 },
 {
 "z":107,
@@ -2786,8 +2892,9 @@ const ELEMENTS = [
 13,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Niels Bohr'dan gelir."
+"k":"Yapay ve radyoaktif bir geçiş metalidir. Atomları çok kısa sürede bozunur. Tabloda renyumun altındadır ve ona benzer özellikler göstermesi beklenir. Yalnızca araştırmalarda üretilir.",
+"d":"1981'de Almanya'daki Darmstadt'ta GSI laboratuvarında Peter Armbruster ve Gottfried Münzenberg'in ekibi elementi elde etti. Adı, atom modelini geliştiren Danimarkalı fizikçi Niels Bohr'dan gelir.",
+"i":"Elementin elde edilmesi için bizmut hedefi krom çekirdekleriyle bombardıman edildi."
 },
 {
 "z":108,
@@ -2814,8 +2921,9 @@ const ELEMENTS = [
 14,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Almanya'daki Hessen eyaletinin Latince adı 'Hassia'dan gelir."
+"k":"Yapay ve radyoaktif bir geçiş metalidir. Tabloda osmiyumun altındadır; ona benzer olması beklenir. Birkaç atomu elde edilmiştir; atomları saniyeler içinde bozunur.",
+"d":"1984'te Almanya'daki GSI laboratuvarında Armbruster ve ekibi elementi elde etti. Adı, laboratuvarın bulunduğu Hessen eyaletinin Latince adı 'Hassia'dan gelir.",
+"i":"Hasyum atomunun kimyası ilk kez tek tek atomlarla bile incelenmiş, osmiyuma benzediği gösterilmiştir."
 },
 {
 "z":109,
@@ -2842,8 +2950,9 @@ const ELEMENTS = [
 15,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı fizikçi Lise Meitner'dan gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Çok kısa ömürlü olup yalnızca laboratuvarlarda çok az atom olarak elde edilmiştir. Tabloda iridyumun altında yer aldığı için ona benzemesi beklenir; ancak kimyası deneysel olarak incelenememiştir.",
+"d":"1982'de Almanya'daki GSI laboratuvarında Armbruster ve Münzenberg ekibi elementi elde etti. Adı, nükleer fisyonun açıklanmasında önemli rol oynayan Avusturyalı fizikçi Lise Meitner'den gelir.",
+"i":"Meitneryum, yalnızca bir kadın bilim insanının adını taşıyan elementtir."
 },
 {
 "z":110,
@@ -2870,8 +2979,9 @@ const ELEMENTS = [
 16,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Almanya'daki Darmstadt kentinden gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Atomları saniyeden çok daha kısa sürede bozunur. Tabloda platinin altında yer alır; ancak özellikleri deneysel olarak bilinmez, yalnızca tahmin edilir. Yalnızca araştırmalarda üretilir.",
+"d":"1994'te Almanya'daki GSI laboratuvarında Sigurd Hofmann ve ekibi elementi elde etti. Adı, laboratuvarın bulunduğu Darmstadt kentinden gelir.",
+"i":"Darmstadtiyum, adını tek bir şehirden alan, ender elementlerden biridir."
 },
 {
 "z":111,
@@ -2898,8 +3008,9 @@ const ELEMENTS = [
 17,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı X-ışınlarını bulan Wilhelm Röntgen'den gelir."
+"k":"Yapay ve radyoaktif bir elementtir. En kararlı izotopunun yarı ömrü birkaç dakikadır. Tabloda altının altında yer aldığı için ona benzemesi beklenir; ancak özellikleri deneysel olarak bilinmez. Yalnızca birkaç atomu üretilmiştir.",
+"d":"1994'te Almanya'daki GSI laboratuvarında Sigurd Hofmann ve ekibi elementi elde etti. Adı, X-ışınlarını keşfeden Alman fizikçi Wilhelm Conrad Röntgen'den gelir.",
+"i":"Röntgenyum, X-ışınının mucidinin adını taşır; Röntgen, 1901'de ilk Nobel Fizik Ödülü'nü kazandı."
 },
 {
 "z":112,
@@ -2926,8 +3037,9 @@ const ELEMENTS = [
 18,
 2
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Nicolaus Kopernik'ten gelir."
+"k":"Yapay ve radyoaktif bir elementtir; atomları kısa sürede bozunur. Tabloda cıvanın altında yer alır ve ona benzer şekilde sıvı veya gaz olabileceği tahmin edilir. Yalnızca araştırmalarda üretilir.",
+"d":"1996'da Almanya'daki GSI laboratuvarında Sigurd Hofmann ve ekibi elementi elde etti. Adı, Dünya'nın Güneş'in etrafında döndüğünü öne süren Polonyalı astronom Nikolaus Kopernik'ten gelir.",
+"i":"Kopernikyum, tabloda adını bir astronomdan alan elementtir."
 },
 {
 "z":113,
@@ -2954,8 +3066,9 @@ const ELEMENTS = [
 18,
 3
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Japonya'nın Japonca adı 'Nihon'dan gelir; Asya'da keşfedilen ilk elementtir."
+"k":"Yapay ve radyoaktif bir elementtir. Atomları saniyenin çok küçük bir bölümünde bozunur. Tabloda talyumun altında yer alır. Özellikleri deneysel olarak bilinmez, tahmin edilir. Yalnızca araştırmalarda üretilir.",
+"d":"2004'te Japonya'daki RIKEN laboratuvarında Kosuke Morita ve ekibi elementi elde etti. Adı, Japonya'nın Japonca adı 'Nihon'dan gelir.",
+"i":"Nihonyum, Asya'da keşfedilen ilk elementtir."
 },
 {
 "z":114,
@@ -2982,8 +3095,9 @@ const ELEMENTS = [
 18,
 4
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Rus fizikçi Georgy Flerov'dan gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Atomları saniyeler içinde bozunur. Tabloda kurşunun altında yer alır. Özellikleri deneysel olarak çok az bilinir; kurşuna göre bazı soy gaza benzer davranışlar gösterebileceği tahmin edilmiştir. Yalnızca araştırmalarda üretilir.",
+"d":"1998-99'da Rusya'daki Dubna'da Yuri Oganessian önderliğindeki ekip elementi elde etti. Adı, Dubna'daki Flerov Nükleer Reaksiyonlar Laboratuvarı'ndan ve onun kurucusu fizikçi Georgy Flerov'dan gelir.",
+"i":"Flerovyum, ağır elementlerin kararlı olabileceği varsayılan 'kararlılık adası' yakınındadır."
 },
 {
 "z":115,
@@ -3010,8 +3124,9 @@ const ELEMENTS = [
 18,
 5
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Moskova bölgesinden gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Atomları saniyenin çok küçük bir bölümünde bozunur. Tabloda bizmutun altında yer alır. Özellikleri deneysel olarak bilinmez, tahmin edilir. Yalnızca araştırmalarda üretilir.",
+"d":"2003'te Rusya'daki Dubna'da ve ABD'deki Lawrence Livermore Ulusal Laboratuvarı'nda ortak çalışma sonucu elde edildi. Adı, Dubna'nın bulunduğu Moskova bölgesinden (Moskova Oblastı) gelir.",
+"i":"Moskovyum, 2016'da resmî adını alan dört elementten biridir."
 },
 {
 "z":116,
@@ -3038,8 +3153,9 @@ const ELEMENTS = [
 18,
 6
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı ABD'deki Lawrence Livermore Ulusal Laboratuvarı'ndan gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Atomları saniyeler içinde bozunur. Tabloda polonyumun altında yer alır. Özellikleri deneysel olarak bilinmez, tahmin edilir. Yalnızca araştırmalarda üretilir.",
+"d":"2000'de Rusya'daki Dubna'da Yuri Oganessian ve ekibi, ABD'deki Lawrence Livermore Ulusal Laboratuvarı ile birlikte elementi elde etti. Adı, bu laboratuvardan gelir.",
+"i":"Livermoryum, bir ABD ulusal laboratuvarının adını taşıyan elementtir."
 },
 {
 "z":117,
@@ -3066,8 +3182,9 @@ const ELEMENTS = [
 18,
 7
 ],
-"k":"Laboratuvarda yapay olarak üretilir; ömrü saniyeden bile kısadır. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı ABD'nin Tennessee eyaletinden gelir."
+"k":"Yapay ve radyoaktif bir elementtir. Halojen grubunda yer alır. Atomları saniyenin çok küçük bir bölümü kadar yaşar. Özellikleri deneysel olarak bilinmez; metal ve ametal arasında bir davranış göstermesi beklenir. Yalnızca araştırmalarda üretilir.",
+"d":"2010'da Rusya'daki Dubna'da ve ABD'de Oak Ridge, Vanderbilt ve Livermore ekiplerinin ortak çalışmasıyla elde edildi. Adı, Oak Ridge ve Vanderbilt'in bulunduğu Tennessee eyaletinden gelir.",
+"i":"Tenesin elde edilirken hedef olarak kullanılan berkelyum, ABD'de Oak Ridge'deki reaktörde üretildi."
 },
 {
 "z":118,
@@ -3094,7 +3211,8 @@ const ELEMENTS = [
 18,
 8
 ],
-"k":"Laboratuvarda yapay olarak üretilir; bugüne kadar çok az atomu elde edilmiştir. Pratik bir kullanımı yoktur, yalnızca bilimsel araştırmalarda incelenir.",
-"d":"Adı Rus fizikçi Yuri Oganessian'dan gelir; periyodik tablonun son (118.) elementidir."
+"k":"Yapay ve radyoaktif bir elementtir; periyodik tablonun bilinen en ağır elementi ve soy gaz grubunun son üyesidir. Bugüne kadar yalnızca birkaç atomu elde edilmiştir ve atomları bir milisaniyeden kısa sürede bozunur. Soy gaz grubunda olsa da diğerlerinden farklı olarak katı olabileceği ve tepkimeye girebileceği tahmin edilmektedir.",
+"d":"2002-2005'te Rusya'daki Dubna'da Yuri Oganessian önderliğindeki ekip, ABD'deki Lawrence Livermore Ulusal Laboratuvarı ile birlikte elementi elde etti. Adını Yuri Oganessian'dan aldı.",
+"i":"Oganesson, adı hâlâ yaşayan bir bilim insanına verilen ikinci elementtir (ilki seaborgiyum)."
 }
 ];

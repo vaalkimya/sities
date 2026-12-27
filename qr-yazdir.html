@@ -43,7 +43,7 @@ a{color:#0b5a54}
 <div class="wrap">
   <div class="noprint">
     <h1>QR Kodlarını Yazdır</h1>
-    <p class="sub">118 elementin QR kodu burada hazırlanır. Yazdırıp kesebilir ya da PNG dosyaları olarak indirebilirsin. <a href="index.html">← Siteye dön</a></p>
+    <p class="sub">118 elementin ve 14 sınıfın (Metaller, Ametaller, Halojenler, Soy metaller...) QR kodu burada hazırlanır. Yazdırıp kesebilir ya da PNG dosyaları olarak indirebilirsin. <a href="index.html">← Siteye dön</a></p>
 
     <div class="panel">
       <label for="base">Sitenin yayınlandığı adres</label>
@@ -55,6 +55,8 @@ a{color:#0b5a54}
         <div><label for="size">QR boyutu: <span id="sizeV">3</span> cm</label><input type="range" id="size" min="2" max="6" step="0.5" value="3"></div>
         <div><label for="ecc">Hata düzeltme</label>
           <select id="ecc"><option value="M" selected>Orta (M) — önerilen</option><option value="Q">Yüksek (Q) — zarar görmeye daha dayanıklı</option><option value="L">Düşük (L) — daha sade desen</option></select></div>
+        <div><label for="what">Hangi QR kodları</label>
+          <select id="what"><option value="all" selected>Elementler + sınıflar (132)</option><option value="el">Sadece 118 element</option><option value="cls">Sadece 14 sınıf</option></select></div>
         <div><label for="lbl">Etiket</label>
           <select id="lbl"><option value="1" selected>No + sembol + ad</option><option value="2">Sadece sembol</option><option value="0">Etiket yok</option></select></div>
         <div><button class="btn primary" id="print" type="button">Yazdır / PDF kaydet</button></div>
@@ -68,6 +70,7 @@ a{color:#0b5a54}
 </div>
 
 <script src="data.js"></script>
+<script src="siniflar.js"></script>
 <script src="qr.js"></script>
 <script>
 (function(){
@@ -87,6 +90,13 @@ function guessBase(){
   return u.replace(/[^\/]*$/,'');           // bu sayfanın klasörü
 }
 function urlFor(z){ return cleanBase(baseInput.value)+'#'+z; }
+/* yazdırılacak öğeler: önce elementler, sonra sınıflar */
+function items(){
+  var w = $('what').value, out = [];
+  if(w!=='cls') ELEMENTS.forEach(function(e){ out.push({hash:String(e.z), file:'QR-'+('00'+e.z).slice(-3)+'-'+e.s+'.png', lbl:e.z+' · '+e.s+' <span>'+e.ad+'</span>', short:e.s}); });
+  if(w!=='el') CLASSES.forEach(function(c){ out.push({hash:'sinif/'+c.k, file:'QR-sinif-'+c.k+'.png', lbl:'<span style="color:#000;font-weight:700">'+c.ad+'</span>', short:c.tek}); });
+  return out;
+}
 
 var DEFAULT_BASE = 'https://vaalkimya.github.io/sities/';
 (function(){
@@ -96,7 +106,7 @@ var DEFAULT_BASE = 'https://vaalkimya.github.io/sities/';
 
 function updateWarn(){
   var b = cleanBase(baseInput.value), w = $('warn');
-  $('ex').textContent = b ? 'Örnek: Demir (26) için QR şu adrese gider → '+b+'#26' : '';
+  $('ex').textContent = b ? 'Örnek: Demir (26) için QR şu adrese gider → '+b+'#26 · Ametaller için → '+b+'#sinif/ametal' : '';
   var bad = /^file:/i.test(b) || /^https?:\/\/(localhost|127\.|192\.168\.|10\.)/i.test(b);
   w.hidden = !bad;
   if(bad) w.textContent = 'Dikkat: Bu adres sadece bu bilgisayarda çalışır. Siteyi internette yayınladıktan sonra, yayındaki adresten bu sayfayı aç (ya da yukarıdaki kutuya yayın adresini yaz). Telefon bu adrese ulaşamaz.';
@@ -108,10 +118,10 @@ function build(){
   grid.style.setProperty('--sz', $('size').value+'cm');
   $('sizeV').textContent = $('size').value.replace('.',',');
   grid.innerHTML = '';
-  ELEMENTS.forEach(function(e){
-    var q = QR.encode(urlFor(e.z), ecc);
+  items().forEach(function(e){
+    var q = QR.encode(urlFor(e.hash), ecc);
     var c = document.createElement('div'); c.className='card';
-    var label = mode==='2' ? e.s : e.z+' · '+e.s+' <span>'+e.ad+'</span>';
+    var label = mode==='2' ? e.short : e.lbl;
     c.innerHTML = QR.toSvg(q,2) + '<div class="lb">'+label+'</div>';
     grid.appendChild(c);
   });
@@ -119,7 +129,7 @@ function build(){
 function refresh(){ updateWarn(); try{ build(); }catch(err){ $('warn').hidden=false; $('warn').textContent='QR üretilemedi: '+err.message+' (adres çok uzun olabilir)'; } }
 
 baseInput.addEventListener('input', refresh);
-['size','ecc','lbl'].forEach(function(id){ $(id).addEventListener('input', refresh); });
+['size','ecc','lbl','what'].forEach(function(id){ $(id).addEventListener('input', refresh); });
 $('print').addEventListener('click', function(){ window.print(); });
 
 /* ---- basit ZIP yazıcı (sıkıştırmasız) ---- */
@@ -151,18 +161,18 @@ function canvasPng(canvas){
 function pad3(n){ return ('00'+n).slice(-3); }
 
 $('zip').addEventListener('click', function(){
-  var btn=this, st=$('zipStatus'), ecc=$('ecc').value, files=[], i=0;
+  var btn=this, st=$('zipStatus'), ecc=$('ecc').value, files=[], i=0, list=items();
   btn.disabled=true;
   function step(){
-    if(i>=ELEMENTS.length){
+    if(i>=list.length){
       var blob = makeZip(files), a=document.createElement('a');
       a.href=URL.createObjectURL(blob); a.download='periyodik-tablo-qr-kodlari.zip';
       document.body.appendChild(a); a.click(); a.remove();
-      st.textContent='Hazır: 118 QR kodu indirildi.'; btn.disabled=false; return;
+      st.textContent='Hazır: '+list.length+' QR kodu indirildi.'; btn.disabled=false; return;
     }
-    var e=ELEMENTS[i++]; st.textContent='Hazırlanıyor… '+i+' / 118';
-    var c=document.createElement('canvas'); QR.toCanvas(c, QR.encode(urlFor(e.z),ecc), 1000, 4);
-    canvasPng(c).then(function(data){ files.push({name:'QR-'+pad3(e.z)+'-'+e.s+'.png', data:data}); setTimeout(step,0); });
+    var e=list[i++]; st.textContent='Hazırlanıyor… '+i+' / '+list.length;
+    var c=document.createElement('canvas'); QR.toCanvas(c, QR.encode(urlFor(e.hash),ecc), 1000, 4);
+    canvasPng(c).then(function(data){ files.push({name:e.file, data:data}); setTimeout(step,0); });
   }
   step();
 });

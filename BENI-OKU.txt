@@ -51,6 +51,24 @@ ADIM 5 — QR kodları
   Adres kutusu otomatik doğru gelir. Yazdır'a bas ya da "Hepsini PNG olarak
   indir" ile 118 PNG al. Yazdırmadan önce 2-3 tanesini telefonla okut.
 
+TABLODA QR KODLARI
+  Ana sayfada üstteki "QR kodları" düğmesi tablodaki her kutuya elementin QR kodunu koyar
+  (bilgisayarda varsayılan açık, telefonda kapalı). Kutuya tıklayınca element sayfası açılır.
+
+ELEMENT AÇIKLAMALARI
+  Her elementin açıklaması data.js içindedir: "k" = özellikleri ve kullanımı, "d" = keşfi ve adı,
+  "i" = biliyor muydun? Metinleri düzenleyebilirsin.
+
+SINIF (TÜR) SAYFALARI VE QR KODLARI
+  Sitede 14 sınıf sayfası var: Metaller, Alkali, Toprak alkali, Geçiş, Diğer metaller,
+  Yarı metaller, Ametaller, Halojenler, Soy gazlar, Lantanitler, Aktinitler,
+  Soy metaller, Yarı soy metaller, Amfoter metaller. Adresleri: .../#sinif/ametal gibi.
+  qr-yazdir.html sayfası bu 14 sınıfın QR kodunu da üretir (QR-sinif-ametal.png ...).
+  Yazıları siniflar.js dosyasından, hangi elementin hangi sınıfta olduğunu da aynı
+  dosyadaki EXTRA_MEMBERS bölümünden değiştirebilirsin (soy / yarı soy / amfoter listeleri
+  kaynağa göre değişir; ders kitabınızla karşılaştır).
+  Sınıf fotoğrafı/sesi: images/g-ametal.jpg, audio/g-ametal.mp3 gibi.
+
 ÇOK ÖNEMLİ
   * QR kodlarını bastıktan sonra sitenin adresini (kullanıcı adı veya
     repository adı) DEĞİŞTİRME. Değişirse basılmış kodlar çalışmaz.
