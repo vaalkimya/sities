@@ -90,7 +90,13 @@ const CLASSES = [
    ust:'Metal türünün bir alt sınıfıdır. Be, Al, Zn, Sn, Pb ve Cr farklı sınıflardan gelir; tabloda iki rengin çizgisi görünür.',
    ozet:'Amfoter metaller hem asitlerle hem kuvvetli bazlarla tepkime verip hidrojen gazı açığa çıkaran metallerdir. Ders kitaplarında Be, Al, Zn, Sn, Pb ve Cr bu grupta verilir; en bilinenleri alüminyum (Al) ve çinkodur (Zn).',
    ozellikler:['Asitlerle tepkimeye girip tuz ve H₂ gazı oluştururlar.','Kuvvetli bazlarla (NaOH, KOH gibi) da tepkimeye girip H₂ gazı oluştururlar.','Oksitleri ve hidroksitleri de hem asit hem baz gibi davranır.','"Amfoter" sözcüğü, Yunanca "her ikisi de" anlamındaki sözcükten gelir.','Periyodik tabloda farklı yerlerdedirler: Be (2A), Al (3A), Sn ve Pb (4A), Zn ve Cr (geçiş metali).','Listeye hangi metallerin girdiği kaynaklara göre biraz değişebilir; ders kitabınla karşılaştır.'],
-   kullanim:'Alüminyum folyo, kutu ve uçak gövdesi (Al), çinko kaplama (Zn), lehim ve akü (Sn, Pb).'}
+   kullanim:'Alüminyum folyo, kutu ve uçak gövdesi (Al), çinko kaplama (Zn), lehim ve akü (Sn, Pb).'},
+
+  {k:'radyoaktif', ad:'Radyoaktif elementler', tek:'Radyoaktif', renk:['#b6f06a','#3d6b00'], ozel:true,
+   ust:'Bu sınıf bir "ek özelliktir": radyoaktif elementler aynı zamanda metal, ametal ya da başka bir sınıfa girer. Tabloda radyoaktif elementlerin kutusunun köşesinde küçük bir nokta bulunur. Radyoaktif elementlerin büyük çoğunluğu metaldir (At ametaldir, Rn soy gazdır).',
+   ozet:'Radyoaktif elementlerin çekirdeği kararsızdır; kendiliğinden bozunarak ışıma yapar. Sitede teknesyum (Tc), prometyum (Pm) ve polonyumdan (Po, 84) oganessona (Og, 118) kadar olan elementler radyoaktif olarak işaretlenmiştir.',
+   ozellikler:['Çekirdekleri kararsızdır; alfa (α), beta (β) ya da gama (γ) ışıması yaparak daha kararlı çekirdeğe dönüşür. Buna radyoaktif bozunma denir.','Bozunma hızı yarı ömür ile anlatılır: yarı ömür, atomların yarısının bozunması için geçen süredir (uranyum-238 için yaklaşık 4,5 milyar yıl, bazı yapay elementlerde saniyenin binde biri).','Doğal radyoaktif elementler: Po, Rn, Ra, Ac, Th, Pa ve U. Fr ve At çok az bulunur.','Yapay (laboratuvarda üretilen) radyoaktif elementler: Tc, Pm ve uranyumdan sonra gelen Np ile Og arasındaki tüm elementler.','Radyoaktif ışımalar canlı dokulara zarar verebilir; bu yüzden çok dikkatli ve korumalı çalışılır.','Radyoaktif atomlar kimyasal özellikleri bakımından kararlı eşleniklerine benzer davranır.','Not: Bizmut (Bi) kararlı sayılır; yarı ömrü evrenin yaşından milyarlarca kat uzundur.'],
+   kullanim:'Nükleer enerji santralleri (U, Pu), tıpta görüntüleme ve kanser tedavisi (Tc-99m, I-131), duman dedektörleri (Am), uzay araçlarında nükleer pil (Pu-238) ve arkeolojik yaş tayini (C-14).'}
 ];
 
 // Bir elementin ana sınıfına ek olarak girdiği sınıflar (atom numaralarıyla). Burayı değiştirerek listeyi ders kitabına uydurabilirsin.

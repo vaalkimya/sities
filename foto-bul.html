@@ -22,6 +22,8 @@ progress{width:240px;height:14px}
 .item h3{margin:0;font-size:16px}
 .item h3 span{display:inline-block;min-width:34px;margin-right:6px;padding:1px 6px;border-radius:6px;background:#e7f3f1;color:#0b5a54;font-size:13px}
 .item small{color:#5b6876;display:block}
+.btn.more{margin-top:8px;padding:6px 10px;font-size:12.5px;line-height:1.25}
+.cand span i{color:#5b6876}
 .cands{display:flex;gap:8px;flex-wrap:wrap}
 .cand{width:124px;border:2px solid #dde3e9;border-radius:10px;overflow:hidden;background:#fafbfc;cursor:pointer;padding:0;text-align:left}
 .cand[aria-pressed="true"]{border-color:#0f766e;box-shadow:0 0 0 2px rgba(15,118,110,.3)}
@@ -42,7 +44,7 @@ a{color:#0b5a54}
 <body>
 <div class="wrap">
   <h1>Fotoğraf Bulucu</h1>
-  <p class="sub">Her elementin İngilizce Wikipedia maddesindeki <b>ana fotoğrafını</b> (editörlerin seçtiği) ve Wikimedia Commons'taki diğer <b>serbest lisanslı</b> fotoğrafları bulur. İlk sıradaki, çoğu zaman en doğru olandır. <a href="index.html">← Siteye dön</a></p>
+  <p class="sub">Her elementin İngilizce Wikipedia maddesindeki <b>ana fotoğrafını</b> (editörlerin seçtiği) ve Wikimedia Commons'taki diğer <b>serbest lisanslı</b> fotoğrafları bulur. İlk sıradaki, çoğu zaman en doğru olandır. Bulunamayan ya da beğenmediğin elementlerde elementin yanındaki <b>"Diğer kaynaklarda da ara"</b> düğmesi Türkçe Vikipedi, Openverse, NASA ve Wellcome Collection kaynaklarında da arar (yalnızca o element için; bu siteler çok sık aramaya izin vermez). <a href="index.html">← Siteye dön</a></p>
 
   <div class="panel">
     <b>Nasıl kullanılır?</b>
@@ -106,14 +108,14 @@ function toCand(p, e, curated, kw){
   if(curated) score += 100;
   if(t.indexOf(kw.toLowerCase())>=0) score+=2;
   if(/sample|element|ingot|nugget|crystal|piece|metal/.test(t)) score+=1;
-  return {title:title,page:ii.descriptionurl,thumb:ii.thumburl,
+  return {src:'Wikimedia Commons',title:title,page:ii.descriptionurl,thumb:ii.thumburl,
           full: ii.width>=960 ? ii.thumburl.replace(/\/\d+px-/,'/960px-') : ii.url,
           ext:ext,lic:lic,curated:!!curated,score:score,
           artist:clean(md.Artist && md.Artist.value)||'Wikimedia Commons katılımcısı'};
 }
-function leadImage(e){
-  var t = e.z===80 ? 'Mercury (element)' : e.en;
-  return getJson(WP+'?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=name&titles='+encodeURIComponent(t)).then(function(j){
+function leadImage(e, base, title){
+  var t = title || (e.z===80 ? 'Mercury (element)' : e.en);
+  return getJson((base||WP)+'?action=query&format=json&origin=*&redirects=1&prop=pageimages&piprop=name&titles='+encodeURIComponent(t)).then(function(j){
     var pg = pagesOf(j)[0]; if(!pg || !pg.pageimage) return null;
     return getJson(API+'?action=query&format=json&origin=*&titles='+encodeURIComponent('File:'+pg.pageimage)+META).then(function(j2){
       var p2 = pagesOf(j2)[0]; return p2 ? toCand(p2,e,true,e.en) : null;
@@ -144,6 +146,79 @@ function search(e){
   });
 }
 
+
+/* ---- Ek kaynaklar (isteğe bağlı, tek element için): Türkçe Wikipedia, Openverse, NASA, Wellcome Collection ---- */
+var WPTR = 'https://tr.wikipedia.org/w/api.php';
+function licMap(id, ver){
+  id = String(id||'').toLowerCase();
+  if(id==='cc0') return 'CC0';
+  if(id==='pdm' || id==='pd' || id==='publicdomain') return 'Public domain';
+  if(id==='by') return 'CC BY'+(ver?' '+ver:'');
+  if(id==='by-sa') return 'CC BY-SA'+(ver?' '+ver:'');
+  if(id==='cc-by') return 'CC BY 4.0';
+  if(id==='cc-by-sa') return 'CC BY-SA 4.0';
+  return id.toUpperCase();
+}
+function extFrom(ft, url){
+  var f = String(ft||'').toLowerCase().replace('jpeg','jpg');
+  if(/^(jpg|png|webp)$/.test(f)) return f;
+  var m = /\.(jpe?g|png|webp)(\?|$)/i.exec(url||''); return m ? m[1].toLowerCase().replace('jpeg','jpg') : null;
+}
+function openverse(q, e, kw){
+  return getJson('https://api.openverse.org/v1/images/?q='+encodeURIComponent(q)+'&license=cc0,pdm,by,by-sa&page_size=20&mature=false&category=photograph').then(function(j){
+    return (j.results||[]).map(function(r){
+      var ext = extFrom(r.filetype, r.url); if(!ext || !r.url) return null;
+      if(r.width && r.width<500) return null;
+      var lic = licMap(r.license, r.license_version); if(!okLicense(lic)) return null;
+      var t = String(r.title||'').toLowerCase();
+      return {src:'Openverse ('+(r.source||r.provider||'')+')', title:'ov:'+(r.id||r.url), page:r.foreign_landing_url||r.url, thumb:r.thumbnail||r.url, full:r.url, ext:ext, lic:lic, curated:false,
+              score: t.indexOf(String(kw).toLowerCase())>=0 ? 1 : 0, artist: r.creator || 'Bilinmeyen sahibi'};
+    }).filter(Boolean);
+  });
+}
+function nasa(q, e){
+  return getJson('https://images-api.nasa.gov/search?media_type=image&page_size=12&q='+encodeURIComponent(q)).then(function(j){
+    var items = (j.collection && j.collection.items) || [];
+    return items.map(function(it){
+      var d = it.data && it.data[0], l = it.links && it.links[0]; if(!d || !l || !l.href) return null;
+      var th = l.href;
+      return {src:'NASA Görsel Kütüphanesi', title:'nasa:'+d.nasa_id, page:'https://images.nasa.gov/details/'+encodeURIComponent(d.nasa_id), thumb:th, full:th.replace('~thumb','~medium'),
+              ext:'jpg', lic:'Public domain (NASA)', curated:false, score:0, artist:d.photographer||d.secondary_creator||d.center||'NASA'};
+    }).filter(Boolean);
+  });
+}
+function wellcome(q, e){
+  return getJson('https://api.wellcomecollection.org/catalogue/v2/images?query='+encodeURIComponent(q)+'&locations.license=pdm,cc-by,cc0&pageSize=12').then(function(j){
+    return (j.results||[]).map(function(r){
+      var loc = r.locations && r.locations[0]; if(!loc || !loc.url) return null;
+      var lic = licMap(loc.license && loc.license.id); if(!okLicense(lic)) return null;
+      var full = loc.url.replace(/\/info\.json$/,'/full/960,/0/default.jpg');
+      var th = (r.thumbnail && r.thumbnail.url) || full;
+      return {src:'Wellcome Collection', title:'wc:'+r.id, page:'https://wellcomecollection.org/works/'+((r.source&&r.source.id)||''), thumb:th, full:full, ext:'jpg', lic:lic,
+              curated:false, score:0, artist:(loc.credit)||'Wellcome Collection'};
+    }).filter(Boolean);
+  });
+}
+function extraSearch(e){
+  var errs=0, calls=0;
+  function safe(pr, d){ calls++; return pr.catch(function(){ errs++; return d; }); }
+  var useQ = USE[e.z];
+  return Promise.all([
+    safe(leadImage(e, WPTR, e.ad),null),
+    safe(openverse(e.en+' element', e, e.en),[]),
+    safe(nasa(e.en+' element', e),[]),
+    safe(wellcome(e.en+' element', e),[]),
+    useQ ? safe(openverse(useQ, e, useQ.split(' ')[0]),[]) : Promise.resolve([]),
+    useQ ? safe(wellcome(useQ, e),[]) : Promise.resolve([])
+  ]).then(function(r){
+    if(errs===calls) throw new Error('ağa ulaşılamadı');
+    if(r[0]) r[0].src = 'Vikipedi (Türkçe) / Commons';
+    var main = uniq([r[0]].concat(r[1], r[2], r[3])).sort(function(a,b){return b.score-a.score}).slice(0,10);
+    var use = uniq([].concat(r[4], r[5])).sort(function(a,b){return b.score-a.score}).slice(0,8);
+    return {main:main, use:use};
+  });
+}
+
 var SLOT = ['1. Elementin kendisi','2. Kullanım alanı','3. Kullanım alanı (isteğe bağlı)'];
 function slotPool(r,k){ return r.pools[k===0?0:1]; }
 function render(){
@@ -153,6 +228,18 @@ function render(){
     var it = document.createElement('div'); it.className='item';
     var h = document.createElement('div');
     h.innerHTML = '<h3><span>'+e.z+'</span>'+e.s+'</h3><small>'+e.ad+' ('+e.en+')</small>';
+    var mb = document.createElement('button'); mb.type='button'; mb.className='btn more';
+    mb.textContent = r.more ? 'Ek kaynaklar arandı ✓' : 'Diğer kaynaklarda da ara'; mb.disabled = !!r.more;
+    mb.title = 'Türkçe Vikipedi, Openverse, NASA ve Wellcome Collection kaynaklarında bu element için ara';
+    mb.addEventListener('click', function(){
+      mb.disabled = true; mb.textContent = 'Aranıyor…';
+      extraSearch(e).then(function(x){
+        r.pools[0] = uniq(r.pools[0].concat(x.main)); r.pools[1] = uniq(r.pools[1].concat(x.use)); r.more = true;
+        if(!USE[e.z] && x.use.length){ USE[e.z] = USE[e.z] || e.en; }
+        r.error = null; render();
+      }).catch(function(){ mb.disabled=false; mb.textContent='Ulaşılamadı, tekrar dene'; });
+    });
+    h.appendChild(mb);
     it.appendChild(h);
     var wrap = document.createElement('div');
     if(r.error){ wrap.innerHTML='<div class="empty">Arama başarısız: '+r.error+'</div>'; }
@@ -166,7 +253,7 @@ function render(){
       else {
         pool.forEach(function(cd,i){
           var b = document.createElement('button'); b.type='button'; b.className='cand'; b.setAttribute('aria-pressed', String(r.sel[k]===i));
-          b.innerHTML='<img loading="lazy" alt="" src="'+cd.thumb+'"><span>'+(cd.curated?'<b>Wikipedia ana fotoğrafı</b><br>':'')+cd.lic+'<br><a href="'+cd.page+'" target="_blank" rel="noopener">Commons sayfası</a></span>';
+          b.innerHTML='<img loading="lazy" alt="" src="'+cd.thumb+'"><span>'+(cd.curated?'<b>Wikipedia ana fotoğrafı</b><br>':'')+cd.lic+'<br><i>'+cd.src+'</i><br><a href="'+cd.page+'" target="_blank" rel="noopener">Kaynak sayfası</a></span>';
           b.title = cd.title;
           b.addEventListener('click', function(ev){ if(ev.target.tagName==='A') return; r.sel[k]=i; render(); });
           c.appendChild(b);
@@ -240,7 +327,7 @@ $('dl').addEventListener('click', function(){
     $('st').textContent='İndiriliyor… '+i+' / '+jobs.length;
     fetch(j.cd.full).then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.arrayBuffer(); }).then(function(ab){
       files.push({name:'images/'+j.name+'.'+j.cd.ext, data:new Uint8Array(ab)});
-      credits.push('  '+JSON.stringify(j.name)+': '+JSON.stringify('Fotoğraf: '+j.cd.artist+', '+j.cd.lic+', Wikimedia Commons')+',');
+      credits.push('  '+JSON.stringify(j.name)+': '+JSON.stringify('Fotoğraf: '+j.cd.artist+', '+j.cd.lic+', '+j.cd.src)+',');
     }).catch(function(){ failed.push(j.name); }).then(step);
   }
   step();

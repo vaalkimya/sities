@@ -291,7 +291,7 @@ function multiAttr(tags, sw){
   return {cls:' multi', style:' style="--c1:'+CLS[tags[0]].renk[0]+';--c2:'+CLS[tags[1]].renk[0]+';--dk:'+CLS[tags[1]].renk[1]+(sw?';--sw:'+sw+'px':'')+'"'};
 }
 function tagNames(e){ return e.tags.map(function(k){return CLS[k].tek}).join(' · '); }
-function membersOf(k){ return ELEMENTS.filter(function(e){ return k==='metal' ? TYPE[e.c]==='Metal' : e.tags.indexOf(k)>=0; }); }
+function membersOf(k){ return ELEMENTS.filter(function(e){ return k==='radyoaktif' ? e.r : k==='metal' ? TYPE[e.c]==='Metal' : e.tags.indexOf(k)>=0; }); }
 
 /* ---------- site metinleri ---------- */
 $('siteTitle').textContent = SITE.baslik || 'Periyodik Tablo';
@@ -307,7 +307,8 @@ var S = {q:'', cat:'', ty:'', st:'', or:'', pe:'', view:'table', qr: window.inne
 var qrDone = false;
 
 function matches(e){
-  if(S.cat && e.tags.indexOf(S.cat)<0) return false;
+  if(S.cat==='radyoaktif'){ if(!e.r) return false; }
+  else if(S.cat && e.tags.indexOf(S.cat)<0) return false;
   if(S.st && e.h!==S.st) return false;
   if(S.ty && TYPE[e.c]!==S.ty) return false;
   if(S.or && e.o!==S.or) return false;
@@ -579,7 +580,7 @@ function showDetail(e){
   var rad = e.r ? 'Evet' : 'Hayır';
   var ma = multiAttr(e.tags, 22);
   var badgeHtml = e.tags.map(function(k){ return '<a class="badge c-'+k+'" href="#sinif/'+k+'" title="Bu sınıfın sayfasını aç">'+esc(CLS[k].tek)+'</a>'; }).join('') + (typ==='Metal' ? '<a class="badge c-metal" href="#sinif/metal" title="Bu türün sayfasını aç">Metal</a>' : '');
-  var groupsHtml = e.tags.map(function(k){ return '<a href="#sinif/'+k+'">'+esc(CLS[k].tek)+'</a>'; }).join(' · ') + (typ==='Metal' ? ' · <a href="#sinif/metal">Metal</a>' : '');
+  var groupsHtml = e.tags.map(function(k){ return '<a href="#sinif/'+k+'">'+esc(CLS[k].tek)+'</a>'; }).join(' · ') + (typ==='Metal' ? ' · <a href="#sinif/metal">Metal</a>' : '') + (e.r ? ' · <a href="#sinif/radyoaktif">Radyoaktif</a>' : '');
 
   d.innerHTML =
    '<div class="d-nav">'+
@@ -597,7 +598,7 @@ function showDetail(e){
      '</div>'+
      '<div class="d-right">'+
        '<h2>'+esc(e.ad)+'<small>'+esc(e.en)+'</small></h2>'+
-       '<div class="badges">'+badgeHtml+'<span class="badge plain">'+STATES[e.h]+(e.h==='bilinmiyor'?'':' (oda sıc.)')+'</span>'+(e.r?'<span class="badge plain">Radyoaktif</span>':'')+(e.o==='yapay'?'<span class="badge plain">Yapay element</span>':'')+'</div>'+
+       '<div class="badges">'+badgeHtml+'<span class="badge plain">'+STATES[e.h]+(e.h==='bilinmiyor'?'':' (oda sıc.)')+'</span>'+(e.r?'<a class="badge c-radyoaktif" href="#sinif/radyoaktif" title="Bu sınıfın sayfasını aç">Radyoaktif</a>':'')+(e.o==='yapay'?'<span class="badge plain">Yapay element</span>':'')+'</div>'+
        '<div class="panel text-box"><p><b>Özellikleri ve kullanım alanları</b><br>'+esc(e.k)+'</p><p><b>Keşfi ve adı</b><br>'+esc(e.d)+'</p>'+(e.i?'<p class="fact"><b>Biliyor muydun?</b> '+esc(e.i)+'</p>':'')+'</div>'+
        '<div class="panel"><table class="props"><tbody>'+
          '<tr><th>Atom numarası</th><td>'+e.z+'<small>Proton sayısı = '+e.z+' (nötr atomda elektron sayısı da '+e.z+')</small></td></tr>'+
@@ -656,7 +657,7 @@ function showClass(c){
      '</div></div>'+
      '<div class="d-right">'+
        '<h2>'+esc(c.ad)+'</h2>'+
-       '<div class="badges"><span class="badge">'+(c.tur?'Element türü':'Element sınıfı')+'</span><span class="badge plain">'+mem.length+' element</span></div>'+
+       '<div class="badges"><span class="badge">'+(c.tur?'Element türü':c.ozel?'Ek özellik':'Element sınıfı')+'</span><span class="badge plain">'+mem.length+' element</span></div>'+
        '<div class="panel text-box"><p>'+esc(c.ozet)+'</p><p class="up">'+esc(c.ust)+'</p>'+
          '<p style="margin-top:12px"><b>Özellikleri</b></p><ul>'+c.ozellikler.map(function(t){return '<li>'+esc(t)+'</li>'}).join('')+'</ul>'+
          '<p><b>Nerelerde kullanılır?</b> '+esc(c.kullanim)+'</p></div>'+
